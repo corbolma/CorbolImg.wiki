@@ -23,10 +23,27 @@ Nella finestra puoi aggiungere altre immagini con **+ Immagini**, **+ Cartella**
 |---|---|
 | **Converti in** | formato di uscita (vedi [[Formati supportati|Formati-supportati]]) |
 | **Qualità** | per JPEG, JPEG XR e PDF: più bassa = file più leggeri |
-| **Riduci se il lato lungo supera** | rimpicciolisce solo le immagini più grandi del valore indicato (in pixel), mantenendo le proporzioni |
+| **Dimensioni** | lascia le immagini come sono oppure le riduce: vedi [Riduzione](#riduzione) |
 | **Salva in** | nella stessa cartella dell'originale, oppure in una cartella a scelta |
 | **Sovrascrivi i file esistenti** | se è spento e il file esiste già, viene creato `foto (1).jpg`, `foto (2).jpg`... |
 | **Apri la cartella al termine** | apre Esplora file sulla cartella di destinazione |
+
+### Riduzione
+Il menu **Dimensioni** offre quattro scelte:
+
+| Scelta | Cosa fa | Esempio con una foto 4032 × 3024 |
+|---|---|---|
+| **Dimensioni originali** | nessuna riduzione | 4032 × 3024 |
+| **Riduci il lato lungo a** *N* px | il lato più lungo non supera *N* | 2048 → 2048 × 1536 |
+| **Riduci per stare in** *L* × *A* px | l'immagine entra in un riquadro largo *L* e alto *A* | 1920 × 1080 → 1440 × 1080 |
+| **Riduci in percentuale al** *N* % | entrambi i lati vengono moltiplicati per *N* % (da 1 a 99) | 50% → 2016 × 1512 |
+
+Con **Riduci per stare in** compare la casella **Mantieni proporzioni** (attiva di default):
+
+- **selezionata**: larghezza e altezza sono legate. Cambiando un lato cambia anche l'altro, con le proporzioni dell'immagine selezionata (o della prima in elenco), e ogni immagine entra nel riquadro **senza deformarsi**;
+- **non selezionata**: i due campi sono indipendenti e l'immagine viene portata **esattamente** a quella larghezza e altezza, anche deformandola.
+
+In tutte le modalità le immagini più piccole **non vengono mai ingrandite**. Sotto l'anteprima compare la dimensione finale dell'immagine selezionata (es. *Ridotta a 1440 × 1080 px*). Ogni modalità ricorda i propri valori.
 
 ### Peso previsto
 Mentre cambi formato, qualità o riduzione, la colonna **Previsto** mostra quanto peserà ogni file convertito, e in basso compare il **totale previsto** rispetto a quello attuale (es. *≈ 711 KB, ora 6,4 MB, −89%*). Sotto l'anteprima c'è anche il confronto per l'immagine selezionata.
