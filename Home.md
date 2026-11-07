@@ -1,1 +1,28 @@
-Welcome to the AppImg wiki!
+# AppImg
+
+**AppImg** è un visualizzatore di immagini per Windows 10/11, leggero e veloce, con un **convertitore** integrato.
+
+- apre JPEG, PNG, HEIC, WebP, AVIF, TIFF, GIF animate, RAW e altri formati
+- scorre le immagini della cartella, con zoom, rotazione, schermo intero e presentazione
+- mostra le informazioni della foto: data dello scatto, fotocamera, esposizione, posizione GPS
+- salva in un altro formato o converte **molte immagini insieme**, mostrando **prima** quanto peseranno
+- converte direttamente da Esplora file con **Invia a → AppImg**
+- non servono permessi di amministratore e le immagini non escono mai dal PC
+
+Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.
+
+**[⬇ Scarica l'ultima versione](https://github.com/corbolma/AppImg/releases/latest)**
+
+![Il visualizzatore di AppImg](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/visualizzatore.png)
+
+## Pagine
+- [[Installazione]]: installare, aggiornare, disinstallare e impostare AppImg come visualizzatore predefinito
+- [[Guida utente|Guida-utente]]: il visualizzatore, i tasti e il menu
+- [[Convertitore]]: Salva come, conversione di più immagini, peso previsto
+- [[Formati supportati|Formati-supportati]]: cosa apre, cosa salva e quali estensioni di Windows servono
+- [[Domande frequenti|Domande-frequenti]]: SmartScreen, foto HEIC che non si aprono, app predefinita...
+- [[Distribuzione aziendale|Distribuzione-aziendale]]: installazione silenziosa e note per l'IT
+- [[Lingue e traduzioni|Lingue-e-traduzioni]]: cambiare lingua e aggiungere una traduzione
+- [[Compilare e rilasciare|Compilare-e-rilasciare]]: per chi vuole modificare il codice
+
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/AppImg/issues).

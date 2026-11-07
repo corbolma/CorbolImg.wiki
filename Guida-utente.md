@@ -1,0 +1,63 @@
+# Guida utente
+
+AppImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra o con **Apri** (Ctrl+O).
+
+## Scorrere le immagini
+Quando apri un'immagine, AppImg carica anche le altre della stessa cartella:
+
+- frecce **← →**, **PagSu / PagGiù**, **Spazio**, i **tasti laterali del mouse** o le frecce che compaiono ai lati della finestra
+- **Home / Fine** per la prima e l'ultima
+- la barra in basso mostra la posizione (es. *2 / 6*), le dimensioni, il peso, il formato e lo zoom
+
+Le immagini vicine vengono preparate in anticipo, così il passaggio è immediato.
+
+## Zoom e spostamento
+- **rotellina** del mouse: zoom attorno al punto indicato
+- **+ / −**: zoom; **0**: adatta alla finestra; **1**: dimensioni reali (100%)
+- **doppio clic**: passa da *adatta* a 100% e viceversa
+- **trascina** con il mouse per spostarti nelle immagini più grandi della finestra
+
+## Rotazione, schermo intero, presentazione
+- **R** ruota a destra, **Shift+R** a sinistra. La rotazione serve a guardare l'immagine: per salvarla ruotata usa **Salva come** (vedi [[Convertitore]]).
+- **F11** o **F**: schermo intero; **Esc** per uscire
+- **F5**: presentazione a schermo intero, un'immagine ogni 4 secondi
+
+Le foto del telefono vengono mostrate dritte secondo l'orientamento EXIF, le GIF animate vengono riprodotte e la trasparenza compare su uno sfondo a scacchi.
+
+## Pannello informazioni
+Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
+
+- nome, cartella (clic per aprirla in Esplora file), formato, dimensioni in pixel e megapixel, peso, data di modifica
+- se presenti nei metadati: **data dello scatto**, **fotocamera**, **esposizione** (diaframma, tempo, ISO, focale), software
+- **posizione GPS**, con un link che apre la mappa su OpenStreetMap
+
+## Tasti
+| Tasto | Azione | Tasto | Azione |
+|---|---|---|---|
+| ← → · PagSu PagGiù · Spazio | immagine precedente / successiva | Ctrl+O | apri |
+| Home · Fine | prima / ultima | Ctrl+S | salva come |
+| + − · rotellina | zoom | Ctrl+E | converti |
+| 0 · 1 | adatta · dimensioni reali | Ctrl+C | copia |
+| R · Shift+R | ruota a destra / sinistra | Canc | sposta nel Cestino |
+| F11 · F · Esc | schermo intero | I | informazioni |
+| F5 | presentazione | Ctrl+W | chiudi |
+
+**Ctrl+C** copia l'immagine negli appunti: puoi incollarla in un altro programma oppure, come file, in Esplora file. **Canc** sposta il file nel **Cestino**, da dove si può recuperare.
+
+Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Copia, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
+
+## Menu ⋯
+| Voce | Cosa fa |
+|---|---|
+| **Mostra in Esplora file** | apre la cartella con il file selezionato |
+| **Copia** | come Ctrl+C |
+| **Presentazione** | come F5 |
+| **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → AppImg* |
+| **Lingua / Language** | automatica (lingua di Windows), italiano, inglese o un'altra lingua inclusa |
+| **Controlla aggiornamenti** | cerca una nuova versione su GitHub; vedi [[Installazione]] |
+| **Controlla automaticamente (una volta al giorno)** | spento di default |
+| **Pagina del progetto (GitHub)** | apre il sito del progetto |
+| **Informazioni su AppImg** | versione, autore, licenza |
+
+## Impostazioni
+AppImg ricorda la dimensione delle finestre, il pannello informazioni aperto o chiuso, la lingua e le ultime scelte del convertitore. Sono salvate in `%APPDATA%\AppImg\settings.txt`.
