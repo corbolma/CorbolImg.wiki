@@ -1,6 +1,6 @@
 # Griglia IA
 
-*Da AppImg 1.2.0.*
+*Da AppImg 1.2.0; dettatura da 1.3.0.*
 
 La **Griglia IA** divide l'immagine come una scacchiera e permette di **migliorare con l'intelligenza artificiale** un riquadro alla volta, salvarlo da solo o **zoomare** dentro di lui dividendolo di nuovo. Si può fare con i pulsanti oppure chiedendolo a parole all'**assistente**.
 
@@ -56,6 +56,11 @@ Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**.
 
 Nel riquadro compaiono la risposta e le azioni eseguite (▸ Migliora C2 ×2, ▸ Suddivide C2, ▸ Salvato: ...). Alla richiesta successiva l'assistente sa com'è andata, quindi puoi continuare a parole: *ora fai lo stesso con D4*. **Stop** interrompe.
 
+### Dettare la richiesta
+Il pulsante 🎤 accanto a **Invia** apre la **dettatura vocale di Windows** (la stessa di Win+H): parla, il testo compare nella casella, poi premi **Invia**. Funziona anche premendo **Win+H** mentre scrivi nella casella.
+
+Il riconoscimento lo fa Windows, non AppImg, che non accede al microfono. Se Windows dice che la dettatura non è disponibile, attiva *Impostazioni → Privacy e sicurezza → Riconoscimento vocale → **Riconoscimento vocale online***.
+
 I riquadri salvati dall'assistente vanno nella **cartella dell'immagine originale** (se non si può scrivere lì, in *Immagini*), con un nome nuovo che non sovrascrive nulla.
 
 ### Quale assistente
@@ -84,6 +89,7 @@ L'immagine originale e i riquadri migliorati **non** vengono mai inviati: il mig
 | Backspace | indietro |
 | E | migliora con IA |
 | Ctrl+S | salva riquadro |
+| Win+H · 🎤 | detta la richiesta all'assistente |
 | Esc | annulla l'operazione in corso |
 | Ctrl+W | chiudi la finestra |
 
