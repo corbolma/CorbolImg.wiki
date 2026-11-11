@@ -8,6 +8,9 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 | `AppImg.cs` | avvio, impostazioni, controllo aggiornamenti, finestra Informazioni |
 | `Viewer.cs` | il visualizzatore |
 | `Converter.cs` | la finestra del convertitore |
+| `Grid.cs` | la Griglia IA: scacchiera, riquadri, zoom, esecuzione delle azioni dell'assistente |
+| `Ai.cs` | assistente: Claude Code, API Claude, compatibile OpenAI, impostazioni e chiavi (DPAPI) |
+| `Esrgan.cs` | download (con SHA-256) ed esecuzione di Real-ESRGAN ncnn-vulkan |
 | `Imaging.cs` | lettura/scrittura delle immagini (WIC), metadati EXIF, ICO e PDF |
 | `Setup.cs` | l'installer, che contiene `AppImg.exe` come risorsa |
 | `Version.cs` | versione, autore e indirizzo del repository, condivisi da app e installer |

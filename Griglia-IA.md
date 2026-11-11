@@ -1,0 +1,97 @@
+# Griglia IA
+
+*Da AppImg 1.2.0.*
+
+La **Griglia IA** divide l'immagine come una scacchiera e permette di **migliorare con l'intelligenza artificiale** un riquadro alla volta, salvarlo da solo o **zoomare** dentro di lui dividendolo di nuovo. Si può fare con i pulsanti oppure chiedendolo a parole all'**assistente**.
+
+Si apre dal visualizzatore con il pulsante **Griglia IA**, con il tasto **G** o dal menu del tasto destro (**Griglia IA...**). Lavora sull'immagine mostrata, con la rotazione già applicata. Non funziona con le GIF animate.
+
+## La scacchiera
+Le **colonne** sono lettere (A, B, C... da sinistra a destra) e le **righe** numeri (1, 2, 3... dall'alto in basso): ogni riquadro ha un nome, come a battaglia navale. **A1** è in alto a sinistra.
+
+**Colonne** e **Righe** si scelgono in alto a destra: fino a 26 colonne e 50 righe, 8 × 8 all'inizio. Cambiando la griglia si perdono i riquadri già migliorati di quella scacchiera (AppImg chiede conferma).
+
+Clicca un riquadro per selezionarlo: a destra compaiono il nome, le dimensioni in pixel e l'anteprima. I riquadri migliorati hanno l'etichetta arancione **IA**.
+
+## Migliora con IA
+Il pulsante **Migliora con IA** (tasto **E**) ingrandisce il riquadro selezionato con [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), una rete neurale che **ricostruisce i dettagli** (bordi, trame, scritte) invece di limitarsi a stirare i pixel.
+
+| Modello | Quando usarlo |
+|---|---|
+| **Foto (più dettagli)** | fotografie; è il più accurato |
+| **Disegni e grafica** | illustrazioni, fumetti, anime, loghi, schermate |
+| **Veloce** | quando serve un risultato rapido o il PC è lento |
+
+**Ingrandimento**: ×2, ×3 o ×4. Il risultato può arrivare al massimo a 80 megapixel: per un riquadro grande scegli ×2, oppure suddividilo e migliora i riquadri più piccoli.
+
+Real-ESRGAN gira **sul PC** e usa la scheda video tramite Vulkan: vanno bene anche le grafiche integrate Intel e AMD con i driver aggiornati. Le immagini non escono dal computer. Un riquadro di qualche centinaio di pixel richiede pochi secondi; **Annulla** (o Esc) interrompe.
+
+### Primo utilizzo
+Real-ESRGAN non è incluso nell'installer. Al primo miglioramento AppImg chiede il permesso e lo scarica dalla **release ufficiale su GitHub** (circa 45 MB, una volta sola). Controlla lo SHA-256 del file, tiene solo il programma e i modelli e li mette in `%LOCALAPPDATA%\AppImg\realesrgan`. La disinstallazione di AppImg lo rimuove.
+
+## Salva riquadro
+**Salva riquadro...** (Ctrl+S) salva solo il riquadro selezionato: la **versione migliorata**, se c'è, altrimenti l'originale. Il nome proposto dice da dove viene:
+
+| Nome | Significato |
+|---|---|
+| `foto_F3.png` | riquadro F3, non migliorato |
+| `foto_F3_x4.png` | riquadro F3 migliorato ×4 |
+| `foto_F3-B2_x2.png` | riquadro B2 dentro F3, migliorato ×2 |
+
+Formati: gli stessi di *Salva come* (vedi [[Formati supportati|Formati-supportati]]).
+
+## Suddividi riquadro (zoom)
+**Suddividi riquadro**, il **doppio clic** o **Invio** aprono il riquadro come una **nuova scacchiera**, con la stessa griglia: se il riquadro era migliorato si lavora sulla versione migliorata, quindi ogni livello aggiunge dettaglio. Si può continuare quanto si vuole: F3 → B2 → C1...
+
+In alto si vede dove sei, ad esempio **F3 › B2 (IA ×4) · 1760×1760**. **Indietro** (Backspace) torna al livello precedente, **Immagine intera** al primo.
+
+## L'assistente
+Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**. L'assistente guarda la scacchiera, decide i passi e li fa eseguire ad AppImg. Per esempio:
+
+- *migliora F3 e salvalo in JPEG*
+- *dividi in 4×4 e zooma con l'IA su B2*
+- *trova la targa e rendila leggibile*
+- *zooma sull'occhio, poi dividi quel riquadro in 3×3 e salva quello centrale*
+- *torna all'immagine intera e salva D5 senza migliorarlo*
+
+Nel riquadro compaiono la risposta e le azioni eseguite (▸ Migliora C2 ×2, ▸ Suddivide C2, ▸ Salvato: ...). Alla richiesta successiva l'assistente sa com'è andata, quindi puoi continuare a parole: *ora fai lo stesso con D4*. **Stop** interrompe.
+
+I riquadri salvati dall'assistente vanno nella **cartella dell'immagine originale** (se non si può scrivere lì, in *Immagini*), con un nome nuovo che non sovrascrive nulla.
+
+### Quale assistente
+Si sceglie con **Impostazioni** nel riquadro Assistente.
+
+| Servizio | Cosa serve |
+|---|---|
+| **Claude Code** (predefinito) | [Claude Code](https://claude.com/claude-code) installato e un abbonamento Claude; nessuna chiave. Il modello si può scegliere (opus, sonnet, haiku) o lasciare quello predefinito |
+| **Claude** (API Anthropic) | una chiave API dalla [console Anthropic](https://console.anthropic.com/) |
+| **Compatibile OpenAI** | indirizzo, chiave e nome di un modello **che vede le immagini**: OpenAI, OpenRouter, oppure Ollama o LM Studio sul PC |
+
+Le chiavi sono salvate in `settings.txt` cifrate con DPAPI di Windows: le legge solo il tuo utente su questo PC.
+
+### Cosa riceve l'assistente
+- il testo che scrivi;
+- la situazione attuale: nome del file, livello, griglia, riquadro selezionato, riquadri già migliorati, esito delle azioni precedenti;
+- se l'opzione **Mostra all'assistente la scacchiera** è attiva (lo è di default), un'immagine **ridotta** (al massimo 1280 pixel) con la griglia e i nomi dei riquadri, per trovare quello che descrivi. Senza, l'assistente capisce solo i nomi dei riquadri (*migliora F3*).
+
+L'immagine originale e i riquadri migliorati **non** vengono mai inviati: il miglioramento avviene sempre sul PC.
+
+## Tasti della Griglia IA
+| Tasto | Azione |
+|---|---|
+| ← → ↑ ↓ | sposta la selezione |
+| Invio · doppio clic | suddividi il riquadro (zoom) |
+| Backspace | indietro |
+| E | migliora con IA |
+| Ctrl+S | salva riquadro |
+| Esc | annulla l'operazione in corso |
+| Ctrl+W | chiudi la finestra |
+
+## Problemi
+**Real-ESRGAN non ha prodotto il risultato**: serve una scheda video con driver **Vulkan**. Aggiorna i driver della scheda video (Intel, AMD o NVIDIA) da Windows Update o dal sito del produttore.
+
+**Riquadro troppo grande**: il risultato supererebbe 80 megapixel. Scegli un ingrandimento minore, aumenta colonne e righe, oppure suddividi il riquadro.
+
+**Claude Code si è chiuso senza rispondere**: apri un terminale, scrivi `claude` e fai il login; poi riprova.
+
+**Il download di Real-ESRGAN non riesce**: serve l'accesso a `github.com` e `objects.githubusercontent.com`. In alternativa scarica a mano [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) ed estrai `realesrgan-ncnn-vulkan.exe`, le DLL e la cartella `models` in `%LOCALAPPDATA%\AppImg\realesrgan`.

@@ -41,4 +41,4 @@ L'installer chiude AppImg se è aperta, sostituisce i file e **mantiene le impos
 ## Disinstallare
 **Impostazioni → App → App installate → AppImg → Disinstalla**.
 
-Vengono rimossi il programma, i collegamenti (menu Start, desktop, Invia a), la registrazione in *Apri con* / *App predefinite* e le impostazioni. Le tue immagini non vengono toccate.
+Vengono rimossi il programma, i collegamenti (menu Start, desktop, Invia a), la registrazione in *Apri con* / *App predefinite*, le impostazioni e Real-ESRGAN, se era stato scaricato per la [[Griglia IA|Griglia-IA]]. Le tue immagini non vengono toccate.

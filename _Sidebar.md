@@ -3,6 +3,7 @@
 - [Installazione](Installazione)
 - [Guida utente](Guida-utente)
 - [Convertitore](Convertitore)
+- [Griglia IA](Griglia-IA)
 - [Formati supportati](Formati-supportati)
 - [Domande frequenti](Domande-frequenti)
 - [Distribuzione aziendale](Distribuzione-aziendale)

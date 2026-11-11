@@ -30,7 +30,8 @@ L'installer registra AppImg come visualizzatore disponibile (*Apri con*, *App pr
 | Apri con | valore `AppImg.Image` in `HKCU\Software\Classes\<estensione>\OpenWithProgids` |
 | App predefinite | `HKCU\Software\AppImg\Capabilities`, `HKCU\Software\RegisteredApplications\AppImg` |
 | App installate | `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\AppImg` |
-| Impostazioni | `%APPDATA%\AppImg\settings.txt` |
+| Impostazioni | `%APPDATA%\AppImg\settings.txt` (le chiavi API dell'assistente sono cifrate con DPAPI) |
+| Real-ESRGAN (solo se usato) | `%LOCALAPPDATA%\AppImg\realesrgan` (scaricato al primo uso della [[Griglia IA|Griglia-IA]]) |
 
 La disinstallazione rimuove tutti questi elementi.
 
@@ -47,7 +48,9 @@ AppImg e l'installer seguono la lingua di Windows (italiano, inglese o un'altra 
 ## Rete
 AppImg non fa traffico di rete, salvo:
 - **aggiornamenti** (solo su richiesta o con il controllo automatico attivo): HTTPS verso `api.github.com`; il download dell'installer arriva da `github.com` / `objects.githubusercontent.com`;
-- **mappa** della posizione GPS: apre OpenStreetMap nel browser, solo se l'utente clicca il link.
+- **mappa** della posizione GPS: apre OpenStreetMap nel browser, solo se l'utente clicca il link;
+- **Real-ESRGAN** (Griglia IA): download unico, dopo conferma, da `github.com` / `objects.githubusercontent.com`; poi gira in locale sulla GPU (Vulkan);
+- **assistente** della Griglia IA, solo se l'utente lo usa: Claude Code (il programma `claude` installato), `api.anthropic.com` oppure l'indirizzo compatibile OpenAI configurato. Riceve il testo della richiesta e, salvo `ai.sendImage=0` in `settings.txt`, una vista ridotta della scacchiera.
 
 Per gestire gli aggiornamenti centralmente lascia spento il controllo automatico (è il default, `autoUpdate=0` in `settings.txt`) e distribuisci le nuove versioni con `/silent`.
 

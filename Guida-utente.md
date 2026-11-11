@@ -41,10 +41,11 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 | R · Shift+R | ruota a destra / sinistra | Canc | sposta nel Cestino |
 | F11 · F · Esc | schermo intero | I | informazioni |
 | F5 | presentazione | Ctrl+W | chiudi |
+| G | [[Griglia IA|Griglia-IA]] | | |
 
 **Ctrl+C** copia l'immagine negli appunti: puoi incollarla in un altro programma oppure, come file, in Esplora file. **Canc** sposta il file nel **Cestino**, da dove si può recuperare.
 
-Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Copia, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
+Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Copia, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
 
 ## Menu ⋯
 | Voce | Cosa fa |

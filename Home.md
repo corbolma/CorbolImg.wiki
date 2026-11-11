@@ -7,7 +7,8 @@
 - mostra le informazioni della foto: data dello scatto, fotocamera, esposizione, posizione GPS
 - salva in un altro formato o converte **molte immagini insieme**, mostrando **prima** quanto peseranno
 - converte direttamente da Esplora file con **Invia a → AppImg**
-- non servono permessi di amministratore e le immagini non escono mai dal PC
+- **Griglia IA**: divide l'immagine a scacchiera, **migliora con l'IA** un riquadro (A1, F3...), lo salva o ci zooma dentro; anche a parole, con un **assistente** (Claude)
+- non servono permessi di amministratore e le immagini restano sul PC (l'assistente della Griglia IA riceve solo una vista ridotta, e solo se lo usi)
 
 Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.
 
@@ -19,6 +20,7 @@ Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di
 - [[Installazione]]: installare, aggiornare, disinstallare e impostare AppImg come visualizzatore predefinito
 - [[Guida utente|Guida-utente]]: il visualizzatore, i tasti e il menu
 - [[Convertitore]]: Salva come, conversione di più immagini, riduzione, peso previsto
+- [[Griglia IA|Griglia-IA]]: scacchiera, miglioramento dei riquadri con Real-ESRGAN, zoom e assistente
 - [[Formati supportati|Formati-supportati]]: cosa apre, cosa salva e quali estensioni di Windows servono
 - [[Domande frequenti|Domande-frequenti]]: SmartScreen, foto HEIC che non si aprono, app predefinita...
 - [[Distribuzione aziendale|Distribuzione-aziendale]]: installazione silenziosa e note per l'IT
