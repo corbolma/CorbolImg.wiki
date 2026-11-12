@@ -1,3 +1,5 @@
+**Italiano** · [English](English)
+
 # AppImg
 
 **AppImg** è un visualizzatore di immagini per Windows 10/11, leggero e veloce, con un **convertitore** integrato.
@@ -7,7 +9,7 @@
 - mostra le informazioni della foto: data dello scatto, fotocamera, esposizione, posizione GPS
 - salva in un altro formato o converte **molte immagini insieme**, mostrando **prima** quanto peseranno
 - converte direttamente da Esplora file con **Invia a → AppImg**
-- **Griglia IA**: divide l'immagine a scacchiera, **migliora con l'IA** un riquadro (A1, F3...), lo salva o ci zooma dentro; anche a parole, con un **assistente** (Claude)
+- **Griglia IA**: divide l'immagine a scacchiera, **migliora con l'IA** un riquadro (A1, F3...), lo salva o ci zooma dentro; anche a parole, scritte o dettate, con un **assistente** (Claude)
 - non servono permessi di amministratore e le immagini restano sul PC (l'assistente della Griglia IA riceve solo una vista ridotta, e solo se lo usi)
 
 Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.

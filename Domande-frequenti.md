@@ -1,3 +1,5 @@
+**Italiano** · [English](FAQ)
+
 # Domande frequenti
 
 ### Windows dice "Windows ha protetto il PC"

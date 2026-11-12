@@ -1,3 +1,5 @@
+**Italiano** · [English](Enterprise-deployment)
+
 # Distribuzione aziendale
 
 AppImg si installa **per utente**, senza permessi di amministratore. Va quindi eseguita nel contesto dell'utente (script di logon, Intune "User context", ecc.), non come SYSTEM.
@@ -51,6 +53,8 @@ AppImg non fa traffico di rete, salvo:
 - **mappa** della posizione GPS: apre OpenStreetMap nel browser, solo se l'utente clicca il link;
 - **Real-ESRGAN** (Griglia IA): download unico, dopo conferma, da `github.com` / `objects.githubusercontent.com`; poi gira in locale sulla GPU (Vulkan);
 - **assistente** della Griglia IA, solo se l'utente lo usa: Claude Code (il programma `claude` installato), `api.anthropic.com` oppure l'indirizzo compatibile OpenAI configurato. Riceve il testo della richiesta e, salvo `ai.sendImage=0` in `settings.txt`, una vista ridotta della scacchiera.
+
+La dettatura della Griglia IA è quella vocale di Windows (Win+H): AppImg non accede al microfono, il riconoscimento segue le impostazioni di Windows.
 
 Per gestire gli aggiornamenti centralmente lascia spento il controllo automatico (è il default, `autoUpdate=0` in `settings.txt`) e distribuisci le nuove versioni con `/silent`.
 

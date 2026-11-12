@@ -1,3 +1,5 @@
+**Italiano** · [English](AI-grid)
+
 # Griglia IA
 
 *Da AppImg 1.2.0; dettatura da 1.3.0.*

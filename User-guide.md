@@ -1,0 +1,66 @@
+[Italiano](Guida-utente) · **English**
+
+# User guide
+
+AppImg opens as a **viewer**: double-click an image (if you chose it as the default app), use *Open with*, drag a file onto the window or use **Open** (Ctrl+O).
+
+## Browsing images
+When you open an image, AppImg also loads the others in the same folder:
+
+- **← →** arrows, **Page Up / Page Down**, **Space**, the **mouse side buttons** or the arrows that appear at the sides of the window
+- **Home / End** for the first and last one
+- the bottom bar shows the position (e.g. *2 / 6*), dimensions, file size, format and zoom
+
+Nearby images are prepared in advance, so switching is instant.
+
+## Zoom and panning
+- mouse **wheel**: zoom around the pointer
+- **+ / −**: zoom; **0**: fit to window; **1**: actual size (100%)
+- **double-click**: switches between *fit* and 100%
+- **drag** with the mouse to move around images larger than the window
+
+## Rotation, full screen, slideshow
+- **R** rotates right, **Shift+R** left. Rotation is for viewing: to save the image rotated use **Save as** (see [[Converter]]).
+- **F11** or **F**: full screen; **Esc** to exit
+- **F5**: full-screen slideshow, one image every 4 seconds
+
+Phone photos are shown upright according to their EXIF orientation, animated GIFs play and transparency is shown on a checkerboard.
+
+## Information panel
+Open and close it with **I** or the ⓘ button. It shows:
+
+- name, folder (click to open it in File Explorer), format, dimensions in pixels and megapixels, file size, modification date
+- if present in the metadata: **date taken**, **camera**, **exposure** (aperture, shutter, ISO, focal length), software
+- **GPS location**, with a link that opens the map on OpenStreetMap
+
+## Keys
+| Key | Action | Key | Action |
+|---|---|---|---|
+| ← → · PgUp PgDn · Space | previous / next image | Ctrl+O | open |
+| Home · End | first / last | Ctrl+S | save as |
+| + − · wheel | zoom | Ctrl+E | convert |
+| 0 · 1 | fit · actual size | Ctrl+C | copy |
+| R · Shift+R | rotate right / left | Del | move to Recycle Bin |
+| F11 · F · Esc | full screen | I | information |
+| F5 | slideshow | Ctrl+W | close |
+| G | [[AI grid|AI-grid]] | | |
+
+**Ctrl+C** copies the image to the clipboard: you can paste it into another program or, as a file, into File Explorer. **Del** moves the file to the **Recycle Bin**, where it can be restored.
+
+**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Copy, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
+
+## ⋯ menu
+| Item | What it does |
+|---|---|
+| **Show in File Explorer** | opens the folder with the file selected |
+| **Copy** | same as Ctrl+C |
+| **Slideshow** | same as F5 |
+| **Set as default image viewer...** | opens *Settings → Default apps → AppImg* |
+| **Lingua / Language** | automatic (Windows language), Italian, English or another included language |
+| **Check for updates** | looks for a new version on GitHub; see [[Installation]] |
+| **Check automatically (once a day)** | off by default |
+| **Project page (GitHub)** | opens the project site |
+| **About AppImg** | version, author, license |
+
+## Settings
+AppImg remembers window sizes, whether the information panel is open, the language and your last converter choices. They are saved in `%APPDATA%\AppImg\settings.txt`.

@@ -1,3 +1,5 @@
+**Italiano** · [English](User-guide)
+
 # Guida utente
 
 AppImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra o con **Apri** (Ctrl+O).

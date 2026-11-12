@@ -1,3 +1,5 @@
+**Italiano** · [English](Building-and-releasing)
+
 # Compilare e rilasciare
 
 Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framework 4.x incluso in Windows (`csc.exe`). Il codice è quindi in **C# 5** (niente `$"..."`, `?.`, `=>` nei membri, `nameof`). Le immagini si leggono e scrivono con WIC tramite WPF (`PresentationCore`, `WindowsBase`), l'interfaccia è in WinForms.
@@ -8,7 +10,7 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 | `AppImg.cs` | avvio, impostazioni, controllo aggiornamenti, finestra Informazioni |
 | `Viewer.cs` | il visualizzatore |
 | `Converter.cs` | la finestra del convertitore |
-| `Grid.cs` | la Griglia IA: scacchiera, riquadri, zoom, esecuzione delle azioni dell'assistente |
+| `Grid.cs` | la Griglia IA: scacchiera, riquadri, zoom, esecuzione delle azioni dell'assistente, dettatura |
 | `Ai.cs` | assistente: Claude Code, API Claude, compatibile OpenAI, impostazioni e chiavi (DPAPI) |
 | `Esrgan.cs` | download (con SHA-256) ed esecuzione di Real-ESRGAN ncnn-vulkan |
 | `Imaging.cs` | lettura/scrittura delle immagini (WIC), metadati EXIF, ICO e PDF |
@@ -28,6 +30,8 @@ build.bat
 build-installer.bat
 ```
 Chiudi AppImg prima di compilare, altrimenti l'exe è bloccato.
+
+`build.bat` compila solo `AppImg.exe` (per lo sviluppo). `build-installer.bat` aggiorna la versione se richiesto, lancia `build.bat` e poi compila l'installer, che contiene `AppImg.exe`.
 
 Ogni testo visibile va scritto con `L.T("italiano", "english")` (o `L.F(...)` con segnaposto `{0}`); dopo aver aggiunto o cambiato testi, lancia `lang-check.ps1`.
 

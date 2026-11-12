@@ -1,3 +1,5 @@
+**Italiano** · [English](Converter)
+
 # Convertitore
 
 AppImg converte le immagini in due modi.

@@ -1,5 +1,6 @@
 **[AppImg](Home)**
 
+**Italiano**
 - [Installazione](Installazione)
 - [Guida utente](Guida-utente)
 - [Convertitore](Convertitore)
@@ -10,4 +11,15 @@
 - [Lingue e traduzioni](Lingue-e-traduzioni)
 - [Compilare e rilasciare](Compilare-e-rilasciare)
 
-[⬇ Scarica](https://github.com/corbolma/AppImg/releases/latest)
+**[English](English)**
+- [Installation](Installation)
+- [User guide](User-guide)
+- [Converter](Converter)
+- [AI grid](AI-grid)
+- [Supported formats](Supported-formats)
+- [FAQ](FAQ)
+- [Enterprise deployment](Enterprise-deployment)
+- [Languages and translations](Languages-and-translations)
+- [Building and releasing](Building-and-releasing)
+
+[⬇ Scarica / Download](https://github.com/corbolma/AppImg/releases/latest)

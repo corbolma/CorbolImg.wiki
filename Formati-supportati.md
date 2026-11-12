@@ -1,3 +1,5 @@
+**Italiano** · [English](Supported-formats)
+
 # Formati supportati
 
 AppImg usa i **codec di Windows** (WIC): legge tutto quello che Windows sa decodificare. Alcuni formati sono già inclusi, altri si aggiungono con estensioni gratuite del Microsoft Store.
