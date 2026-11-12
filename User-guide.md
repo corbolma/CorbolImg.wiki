@@ -2,10 +2,10 @@
 
 # User guide
 
-AppImg opens as a **viewer**: double-click an image (if you chose it as the default app), use *Open with*, drag a file onto the window or use **Open** (Ctrl+O).
+CorbolImg opens as a **viewer**: double-click an image (if you chose it as the default app), use *Open with*, drag a file onto the window or use **Open** (Ctrl+O).
 
 ## Browsing images
-When you open an image, AppImg also loads the others in the same folder:
+When you open an image, CorbolImg also loads the others in the same folder:
 
 - **← →** arrows, **Page Up / Page Down**, **Space**, the **mouse side buttons** or the arrows that appear at the sides of the window
 - **Home / End** for the first and last one
@@ -55,12 +55,12 @@ Open and close it with **I** or the ⓘ button. It shows:
 | **Show in File Explorer** | opens the folder with the file selected |
 | **Copy** | same as Ctrl+C |
 | **Slideshow** | same as F5 |
-| **Set as default image viewer...** | opens *Settings → Default apps → AppImg* |
+| **Set as default image viewer...** | opens *Settings → Default apps → CorbolImg* |
 | **Lingua / Language** | automatic (Windows language), Italian, English or another included language |
 | **Check for updates** | looks for a new version on GitHub; see [[Installation]] |
 | **Check automatically (once a day)** | off by default |
 | **Project page (GitHub)** | opens the project site |
-| **About AppImg** | version, author, license |
+| **About CorbolImg** | version, author, license |
 
 ## Settings
-AppImg remembers window sizes, whether the information panel is open, the language and your last converter choices. They are saved in `%APPDATA%\AppImg\settings.txt`.
+CorbolImg remembers window sizes, whether the information panel is open, the language and your last converter choices. They are saved in `%APPDATA%\CorbolImg\settings.txt`.

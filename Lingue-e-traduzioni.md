@@ -2,27 +2,27 @@
 
 # Lingue e traduzioni
 
-AppImg è disponibile in **italiano** e **inglese**, e altre lingue si possono aggiungere con un semplice file di testo.
+CorbolImg è disponibile in **italiano** e **inglese**, e altre lingue si possono aggiungere con un semplice file di testo.
 
 ## Cambiare lingua
 Menu **⋯ → Lingua / Language**:
 
 | Voce | Effetto |
 |---|---|
-| *Automatica (lingua di Windows)* | predefinita: usa la lingua di Windows se AppImg la conosce, altrimenti l'inglese |
+| *Automatica (lingua di Windows)* | predefinita: usa la lingua di Windows se CorbolImg la conosce, altrimenti l'inglese |
 | *Italiano*, *English*, ... | forza una lingua, indipendentemente da Windows |
 
 Il cambio è immediato, senza riavviare, e vale per tutte le finestre aperte (visualizzatore, convertitore e Griglia IA).
 La voce *Lingua / Language* ha sempre il nome in entrambe le lingue, così si trova anche se l'interfaccia è in una lingua che non si capisce.
 
-La scelta è salvata in `%APPDATA%\AppImg\settings.txt` (`lang=auto`, `lang=it`, `lang=en`, ...). Anche **l'installer e la disinstallazione** usano la lingua scelta nell'app; alla prima installazione usano quella di Windows.
+La scelta è salvata in `%APPDATA%\CorbolImg\settings.txt` (`lang=auto`, `lang=it`, `lang=en`, ...). Anche **l'installer e la disinstallazione** usano la lingua scelta nell'app; alla prima installazione usano quella di Windows.
 
 Numeri e date (es. `1,6 MB`, `05/11/2026`) seguono le impostazioni internazionali di Windows, non la lingua scelta.
 
 ## Aggiungere una lingua
-AppImg è open source (licenza MIT): le traduzioni sono benvenute, **non serve saper programmare**.
+CorbolImg è open source (licenza MIT): le traduzioni sono benvenute, **non serve saper programmare**.
 
-1. Nel repository, copia [`lang/_template.txt`](https://github.com/corbolma/AppImg/blob/main/lang/_template.txt) in `lang/<codice>.txt`, con il codice di lingua di Windows: `de.txt` (tedesco), `fr.txt` (francese), `es.txt` (spagnolo), `pt-BR.txt` (portoghese brasiliano)...
+1. Nel repository, copia [`lang/_template.txt`](https://github.com/corbolma/CorbolImg/blob/main/lang/_template.txt) in `lang/<codice>.txt`, con il codice di lingua di Windows: `de.txt` (tedesco), `fr.txt` (francese), `es.txt` (spagnolo), `pt-BR.txt` (portoghese brasiliano)...
 2. Nella prima riga scrivi il nome della lingua nella lingua stessa: `language = Deutsch`
 3. Scrivi ogni traduzione dopo ` = `:
    ```
@@ -50,4 +50,4 @@ powershell -ExecutionPolicy Bypass -File lang-check.ps1
 
 Per chi modifica il codice: ogni nuovo testo visibile va scritto con `L.T("italiano", "english")`, oppure `L.F("Converti tutte le immagini della cartella ({0})...", "Convert all images in the folder ({0})...", n)` se contiene parti variabili. Mai costruire frasi a pezzi (`"Converti " + n + " immagini"`): non sarebbero traducibili.
 
-Vedi anche [lang/README.md](https://github.com/corbolma/AppImg/blob/main/lang/README.md) (in inglese).
+Vedi anche [lang/README.md](https://github.com/corbolma/CorbolImg/blob/main/lang/README.md) (in inglese).

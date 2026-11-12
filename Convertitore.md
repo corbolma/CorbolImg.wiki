@@ -2,7 +2,7 @@
 
 # Convertitore
 
-AppImg converte le immagini in due modi.
+CorbolImg converte le immagini in due modi.
 
 ## Salva come (una sola immagine)
 **Ctrl+S** o il pulsante **Salva come** salva l'immagine aperta in un altro formato, **con la rotazione applicata**. Il formato si sceglie dal tipo di file nella finestra di salvataggio.
@@ -14,11 +14,11 @@ AppImg converte le immagini in due modi.
 - **Converti tutte le immagini della cartella...**
 - **Apri il convertitore** (vuoto)
 
-Da **Esplora file**: seleziona le immagini → tasto destro → **Invia a → AppImg** (su Windows 11: *Mostra altre opzioni → Invia a*). Il convertitore si apre già con i file selezionati.
+Da **Esplora file**: seleziona le immagini → tasto destro → **Invia a → CorbolImg** (su Windows 11: *Mostra altre opzioni → Invia a*). Il convertitore si apre già con i file selezionati.
 
 Nella finestra puoi aggiungere altre immagini con **+ Immagini**, **+ Cartella** o trascinandole dentro; **Rimuovi** e **Svuota elenco** tolgono le voci.
 
-![Il convertitore](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/convertitore.png)
+![Il convertitore](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/convertitore.png)
 
 ### Opzioni
 | Opzione | Significato |
@@ -50,7 +50,7 @@ In tutte le modalità le immagini più piccole **non vengono mai ingrandite**. S
 ### Peso previsto
 Mentre cambi formato, qualità o riduzione, la colonna **Previsto** mostra quanto peserà ogni file convertito, e in basso compare il **totale previsto** rispetto a quello attuale (es. *≈ 711 KB, ora 6,4 MB, −89%*). Sotto l'anteprima c'è anche il confronto per l'immagine selezionata.
 
-La stima non è una formula: AppImg **codifica davvero** ogni immagine in memoria con le impostazioni scelte, quindi il valore coincide con il file che otterrai.
+La stima non è una formula: CorbolImg **codifica davvero** ogni immagine in memoria con le impostazioni scelte, quindi il valore coincide con il file che otterrai.
 
 ### Durante e dopo la conversione
 La colonna **Stato** mostra per ogni file il nome del file creato e il suo peso, oppure l'errore. In basso compaiono il numero di immagini convertite e il tempo impiegato.

@@ -2,11 +2,11 @@
 
 # AI grid
 
-*Since AppImg 1.2.0; dictation since 1.3.0.*
+*Since CorbolImg 1.2.0; dictation since 1.3.0.*
 
 The **AI grid** divides the image like a chessboard and lets you **enhance with artificial intelligence** one tile at a time, save it on its own or **zoom** into it by dividing it again. You can do it with the buttons or by asking the **assistant** in plain words.
 
-![The AI grid: the assistant divided the photo 3×3, enhanced the helmet tile with AI and zoomed into it](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/griglia.jpg)
+![The AI grid: the assistant divided the photo 3×3, enhanced the helmet tile with AI and zoomed into it](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/griglia.jpg)
 *Request to the assistant: "zoom with AI on the helmet visor, there's a reflection" (Italian interface). Photo: NASA, Apollo 11 (AS11-40-5903), public domain.*
 
 Open it from the viewer with the **AI grid** button, the **G** key or the right-click menu (**AI grid...**). It works on the image shown, with the rotation already applied. It does not work with animated GIFs.
@@ -14,7 +14,7 @@ Open it from the viewer with the **AI grid** button, the **G** key or the right-
 ## The chessboard
 **Columns** are letters (A, B, C... left to right) and **rows** are numbers (1, 2, 3... top to bottom): every tile has a name, like in Battleship. **A1** is top left.
 
-Choose **Columns** and **Rows** at the top right: up to 26 columns and 50 rows, 8 × 8 to start with. Changing the grid discards the tiles already enhanced on that board (AppImg asks for confirmation).
+Choose **Columns** and **Rows** at the top right: up to 26 columns and 50 rows, 8 × 8 to start with. Changing the grid discards the tiles already enhanced on that board (CorbolImg asks for confirmation).
 
 Click a tile to select it: its name, size in pixels and a preview appear on the right. Enhanced tiles carry an orange **AI** label.
 
@@ -32,7 +32,7 @@ The **Enhance with AI** button (**E** key) enlarges the selected tile with [Real
 Real-ESRGAN runs **on your PC** and uses the graphics card through Vulkan: integrated Intel and AMD graphics with up-to-date drivers work too. Images never leave the computer. A tile of a few hundred pixels takes a few seconds; **Cancel** (or Esc) stops it.
 
 ### First use
-Real-ESRGAN is not included in the installer. On the first enhancement AppImg asks for permission and downloads it from the **official GitHub release** (about 45 MB, once). It checks the file's SHA-256, keeps only the program and the models and puts them in `%LOCALAPPDATA%\AppImg\realesrgan`. Uninstalling AppImg removes it.
+Real-ESRGAN is not included in the installer. On the first enhancement CorbolImg asks for permission and downloads it from the **official GitHub release** (about 45 MB, once). It checks the file's SHA-256, keeps only the program and the models and puts them in `%LOCALAPPDATA%\CorbolImg\realesrgan`. Uninstalling CorbolImg removes it.
 
 ## Save tile
 **Save tile...** (Ctrl+S) saves only the selected tile: the **enhanced version** if there is one, otherwise the original. The suggested name tells where it comes from:
@@ -51,7 +51,7 @@ Formats: the same as *Save as* (see [[Supported formats|Supported-formats]]).
 The top bar shows where you are, for example **F3 › B2 (AI ×4) · 1760×1760**. **Back** (Backspace) returns to the previous level, **Whole image** to the first.
 
 ## The assistant
-In the **Assistant** panel write what you want to do and press **Enter** or **Send**. The assistant looks at the chessboard, decides the steps and has AppImg carry them out. For example:
+In the **Assistant** panel write what you want to do and press **Enter** or **Send**. The assistant looks at the chessboard, decides the steps and has CorbolImg carry them out. For example:
 
 - *enhance F3 and save it as JPEG*
 - *divide into 4×4 and zoom with AI on B2*
@@ -66,7 +66,7 @@ Tiles saved by the assistant go to the **folder of the original image** (if it c
 ### Dictating the request
 The 🎤 button next to **Send** opens **Windows voice typing** (the same as Win+H): speak, the text appears in the box, then press **Send**. Pressing **Win+H** while typing in the box works too.
 
-Recognition is done by Windows, not by AppImg, which does not access the microphone. If Windows says voice typing is not available, turn on *Settings → Privacy & security → Speech → **Online speech recognition***.
+Recognition is done by Windows, not by CorbolImg, which does not access the microphone. If Windows says voice typing is not available, turn on *Settings → Privacy & security → Speech → **Online speech recognition***.
 
 ### Which assistant
 Choose it with **Settings** in the Assistant panel.
@@ -105,4 +105,4 @@ The original image and the enhanced tiles are **never** sent: enhancement always
 
 **Claude Code closed without replying**: open a terminal, type `claude` and log in; then try again.
 
-**The Real-ESRGAN download fails**: it needs access to `github.com` and `objects.githubusercontent.com`. Alternatively download [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) manually and extract `realesrgan-ncnn-vulkan.exe`, the DLLs and the `models` folder into `%LOCALAPPDATA%\AppImg\realesrgan`.
+**The Real-ESRGAN download fails**: it needs access to `github.com` and `objects.githubusercontent.com`. Alternatively download [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) manually and extract `realesrgan-ncnn-vulkan.exe`, the DLLs and the `models` folder into `%LOCALAPPDATA%\CorbolImg\realesrgan`.

@@ -1,25 +1,27 @@
 **Italiano** · [English](English)
 
-# AppImg
+# CorbolImg
 
-**AppImg** è un visualizzatore di immagini per Windows 10/11, leggero e veloce, con un **convertitore** integrato.
+> **Prima si chiamava AppImg** (fino alla versione 1.3.0). Chi ha AppImg installata riceve CorbolImg con il normale aggiornamento, con tutte le impostazioni: vedi [[Passaggio da AppImg a CorbolImg|Installazione#passaggio-da-appimg-a-corbolimg]].
+
+**CorbolImg** è un visualizzatore di immagini per Windows 10/11, leggero e veloce, con un **convertitore** integrato.
 
 - apre JPEG, PNG, HEIC, WebP, AVIF, TIFF, GIF animate, RAW e altri formati
 - scorre le immagini della cartella, con zoom, rotazione, schermo intero e presentazione
 - mostra le informazioni della foto: data dello scatto, fotocamera, esposizione, posizione GPS
 - salva in un altro formato o converte **molte immagini insieme**, mostrando **prima** quanto peseranno
-- converte direttamente da Esplora file con **Invia a → AppImg**
+- converte direttamente da Esplora file con **Invia a → CorbolImg**
 - **Griglia IA**: divide l'immagine a scacchiera, **migliora con l'IA** un riquadro (A1, F3...), lo salva o ci zooma dentro; anche a parole, scritte o dettate, con un **assistente** (Claude)
 - non servono permessi di amministratore e le immagini restano sul PC (l'assistente della Griglia IA riceve solo una vista ridotta, e solo se lo usi)
 
 Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.
 
-**[⬇ Scarica l'ultima versione](https://github.com/corbolma/AppImg/releases/latest)**
+**[⬇ Scarica l'ultima versione](https://github.com/corbolma/CorbolImg/releases/latest)**
 
-![Il visualizzatore di AppImg](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/visualizzatore.png)
+![Il visualizzatore di CorbolImg](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/visualizzatore.png)
 
 ## Pagine
-- [[Installazione]]: installare, aggiornare, disinstallare e impostare AppImg come visualizzatore predefinito
+- [[Installazione]]: installare, aggiornare, disinstallare e impostare CorbolImg come visualizzatore predefinito
 - [[Guida utente|Guida-utente]]: il visualizzatore, i tasti e il menu
 - [[Convertitore]]: Salva come, conversione di più immagini, riduzione, peso previsto
 - [[Griglia IA|Griglia-IA]]: scacchiera, miglioramento dei riquadri con Real-ESRGAN, zoom e assistente
@@ -29,4 +31,4 @@ Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di
 - [[Lingue e traduzioni|Lingue-e-traduzioni]]: cambiare lingua e aggiungere una traduzione
 - [[Compilare e rilasciare|Compilare-e-rilasciare]]: per chi vuole modificare il codice
 
-Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/AppImg/issues).
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/CorbolImg/issues).

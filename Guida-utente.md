@@ -2,10 +2,10 @@
 
 # Guida utente
 
-AppImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra o con **Apri** (Ctrl+O).
+CorbolImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra o con **Apri** (Ctrl+O).
 
 ## Scorrere le immagini
-Quando apri un'immagine, AppImg carica anche le altre della stessa cartella:
+Quando apri un'immagine, CorbolImg carica anche le altre della stessa cartella:
 
 - frecce **← →**, **PagSu / PagGiù**, **Spazio**, i **tasti laterali del mouse** o le frecce che compaiono ai lati della finestra
 - **Home / Fine** per la prima e l'ultima
@@ -55,12 +55,12 @@ Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia
 | **Mostra in Esplora file** | apre la cartella con il file selezionato |
 | **Copia** | come Ctrl+C |
 | **Presentazione** | come F5 |
-| **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → AppImg* |
+| **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → CorbolImg* |
 | **Lingua / Language** | automatica (lingua di Windows), italiano, inglese o un'altra lingua inclusa |
 | **Controlla aggiornamenti** | cerca una nuova versione su GitHub; vedi [[Installazione]] |
 | **Controlla automaticamente (una volta al giorno)** | spento di default |
 | **Pagina del progetto (GitHub)** | apre il sito del progetto |
-| **Informazioni su AppImg** | versione, autore, licenza |
+| **Informazioni su CorbolImg** | versione, autore, licenza |
 
 ## Impostazioni
-AppImg ricorda la dimensione delle finestre, il pannello informazioni aperto o chiuso, la lingua e le ultime scelte del convertitore. Sono salvate in `%APPDATA%\AppImg\settings.txt`.
+CorbolImg ricorda la dimensione delle finestre, il pannello informazioni aperto o chiuso, la lingua e le ultime scelte del convertitore. Sono salvate in `%APPDATA%\CorbolImg\settings.txt`.

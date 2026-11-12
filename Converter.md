@@ -2,7 +2,7 @@
 
 # Converter
 
-AppImg converts images in two ways.
+CorbolImg converts images in two ways.
 
 ## Save as (a single image)
 **Ctrl+S** or the **Save as** button saves the open image in another format, **with the rotation applied**. You pick the format from the file type in the save dialog.
@@ -14,11 +14,11 @@ AppImg converts images in two ways.
 - **Convert all images in the folder...**
 - **Open the converter** (empty)
 
-From **File Explorer**: select the images → right-click → **Send to → AppImg** (on Windows 11: *Show more options → Send to*). The converter opens with the selected files already in it.
+From **File Explorer**: select the images → right-click → **Send to → CorbolImg** (on Windows 11: *Show more options → Send to*). The converter opens with the selected files already in it.
 
 In the window you can add more images with **+ Images**, **+ Folder** or by dragging them in; **Remove** and **Clear list** take entries out.
 
-![The converter](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/convertitore.png)
+![The converter](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/convertitore.png)
 *The converter (Italian interface).*
 
 ### Options
@@ -51,7 +51,7 @@ In every mode smaller images are **never enlarged**. Below the preview you see t
 ### Estimated size
 While you change format, quality or downscaling, the **Estimated** column shows how big each converted file will be, and at the bottom the **estimated total** appears next to the current one (e.g. *≈ 711 KB, now 6.4 MB, −89%*). Below the preview there is also the comparison for the selected image.
 
-The estimate is not a formula: AppImg **actually encodes** each image in memory with the chosen settings, so the value matches the file you will get.
+The estimate is not a formula: CorbolImg **actually encodes** each image in memory with the chosen settings, so the value matches the file you will get.
 
 ### During and after the conversion
 The **Status** column shows, for each file, the name and size of the file created, or the error. At the bottom you see the number of images converted and the time taken.

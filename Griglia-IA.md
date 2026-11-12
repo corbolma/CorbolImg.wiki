@@ -2,11 +2,11 @@
 
 # Griglia IA
 
-*Da AppImg 1.2.0; dettatura da 1.3.0.*
+*Da CorbolImg 1.2.0; dettatura da 1.3.0.*
 
 La **Griglia IA** divide l'immagine come una scacchiera e permette di **migliorare con l'intelligenza artificiale** un riquadro alla volta, salvarlo da solo o **zoomare** dentro di lui dividendolo di nuovo. Si può fare con i pulsanti oppure chiedendolo a parole all'**assistente**.
 
-![La Griglia IA: l'assistente ha diviso la foto in 3×3, migliorato con l'IA il riquadro del casco e ci è entrato](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/griglia.jpg)
+![La Griglia IA: l'assistente ha diviso la foto in 3×3, migliorato con l'IA il riquadro del casco e ci è entrato](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/griglia.jpg)
 *Richiesta all'assistente: «zooma con l'IA sul visore del casco, si vede un riflesso». Foto: NASA, Apollo 11 (AS11-40-5903), pubblico dominio.*
 
 Si apre dal visualizzatore con il pulsante **Griglia IA**, con il tasto **G** o dal menu del tasto destro (**Griglia IA...**). Lavora sull'immagine mostrata, con la rotazione già applicata. Non funziona con le GIF animate.
@@ -14,7 +14,7 @@ Si apre dal visualizzatore con il pulsante **Griglia IA**, con il tasto **G** o 
 ## La scacchiera
 Le **colonne** sono lettere (A, B, C... da sinistra a destra) e le **righe** numeri (1, 2, 3... dall'alto in basso): ogni riquadro ha un nome, come a battaglia navale. **A1** è in alto a sinistra.
 
-**Colonne** e **Righe** si scelgono in alto a destra: fino a 26 colonne e 50 righe, 8 × 8 all'inizio. Cambiando la griglia si perdono i riquadri già migliorati di quella scacchiera (AppImg chiede conferma).
+**Colonne** e **Righe** si scelgono in alto a destra: fino a 26 colonne e 50 righe, 8 × 8 all'inizio. Cambiando la griglia si perdono i riquadri già migliorati di quella scacchiera (CorbolImg chiede conferma).
 
 Clicca un riquadro per selezionarlo: a destra compaiono il nome, le dimensioni in pixel e l'anteprima. I riquadri migliorati hanno l'etichetta arancione **IA**.
 
@@ -32,7 +32,7 @@ Il pulsante **Migliora con IA** (tasto **E**) ingrandisce il riquadro selezionat
 Real-ESRGAN gira **sul PC** e usa la scheda video tramite Vulkan: vanno bene anche le grafiche integrate Intel e AMD con i driver aggiornati. Le immagini non escono dal computer. Un riquadro di qualche centinaio di pixel richiede pochi secondi; **Annulla** (o Esc) interrompe.
 
 ### Primo utilizzo
-Real-ESRGAN non è incluso nell'installer. Al primo miglioramento AppImg chiede il permesso e lo scarica dalla **release ufficiale su GitHub** (circa 45 MB, una volta sola). Controlla lo SHA-256 del file, tiene solo il programma e i modelli e li mette in `%LOCALAPPDATA%\AppImg\realesrgan`. La disinstallazione di AppImg lo rimuove.
+Real-ESRGAN non è incluso nell'installer. Al primo miglioramento CorbolImg chiede il permesso e lo scarica dalla **release ufficiale su GitHub** (circa 45 MB, una volta sola). Controlla lo SHA-256 del file, tiene solo il programma e i modelli e li mette in `%LOCALAPPDATA%\CorbolImg\realesrgan`. La disinstallazione di CorbolImg lo rimuove.
 
 ## Salva riquadro
 **Salva riquadro...** (Ctrl+S) salva solo il riquadro selezionato: la **versione migliorata**, se c'è, altrimenti l'originale. Il nome proposto dice da dove viene:
@@ -51,7 +51,7 @@ Formati: gli stessi di *Salva come* (vedi [[Formati supportati|Formati-supportat
 In alto si vede dove sei, ad esempio **F3 › B2 (IA ×4) · 1760×1760**. **Indietro** (Backspace) torna al livello precedente, **Immagine intera** al primo.
 
 ## L'assistente
-Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**. L'assistente guarda la scacchiera, decide i passi e li fa eseguire ad AppImg. Per esempio:
+Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**. L'assistente guarda la scacchiera, decide i passi e li fa eseguire a CorbolImg. Per esempio:
 
 - *migliora F3 e salvalo in JPEG*
 - *dividi in 4×4 e zooma con l'IA su B2*
@@ -64,7 +64,7 @@ Nel riquadro compaiono la risposta e le azioni eseguite (▸ Migliora C2 ×2, �
 ### Dettare la richiesta
 Il pulsante 🎤 accanto a **Invia** apre la **dettatura vocale di Windows** (la stessa di Win+H): parla, il testo compare nella casella, poi premi **Invia**. Funziona anche premendo **Win+H** mentre scrivi nella casella.
 
-Il riconoscimento lo fa Windows, non AppImg, che non accede al microfono. Se Windows dice che la dettatura non è disponibile, attiva *Impostazioni → Privacy e sicurezza → Riconoscimento vocale → **Riconoscimento vocale online***.
+Il riconoscimento lo fa Windows, non CorbolImg, che non accede al microfono. Se Windows dice che la dettatura non è disponibile, attiva *Impostazioni → Privacy e sicurezza → Riconoscimento vocale → **Riconoscimento vocale online***.
 
 I riquadri salvati dall'assistente vanno nella **cartella dell'immagine originale** (se non si può scrivere lì, in *Immagini*), con un nome nuovo che non sovrascrive nulla.
 
@@ -105,4 +105,4 @@ L'immagine originale e i riquadri migliorati **non** vengono mai inviati: il mig
 
 **Claude Code si è chiuso senza rispondere**: apri un terminale, scrivi `claude` e fai il login; poi riprova.
 
-**Il download di Real-ESRGAN non riesce**: serve l'accesso a `github.com` e `objects.githubusercontent.com`. In alternativa scarica a mano [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) ed estrai `realesrgan-ncnn-vulkan.exe`, le DLL e la cartella `models` in `%LOCALAPPDATA%\AppImg\realesrgan`.
+**Il download di Real-ESRGAN non riesce**: serve l'accesso a `github.com` e `objects.githubusercontent.com`. In alternativa scarica a mano [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) ed estrai `realesrgan-ncnn-vulkan.exe`, le DLL e la cartella `models` in `%LOCALAPPDATA%\CorbolImg\realesrgan`.

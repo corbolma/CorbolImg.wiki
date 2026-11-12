@@ -1,4 +1,4 @@
-**[AppImg](Home)**
+**[CorbolImg](Home)**
 
 **Italiano**
 - [Installazione](Installazione)
@@ -22,4 +22,4 @@
 - [Languages and translations](Languages-and-translations)
 - [Building and releasing](Building-and-releasing)
 
-[⬇ Scarica / Download](https://github.com/corbolma/AppImg/releases/latest)
+[⬇ Scarica / Download](https://github.com/corbolma/CorbolImg/releases/latest)
