@@ -4,6 +4,9 @@
 
 La **Griglia IA** divide l'immagine come una scacchiera e permette di **migliorare con l'intelligenza artificiale** un riquadro alla volta, salvarlo da solo o **zoomare** dentro di lui dividendolo di nuovo. Si può fare con i pulsanti oppure chiedendolo a parole all'**assistente**.
 
+![La Griglia IA: l'assistente ha diviso la foto in 3×3, migliorato con l'IA il riquadro del casco e ci è entrato](https://raw.githubusercontent.com/corbolma/AppImg/main/docs/griglia.jpg)
+*Richiesta all'assistente: «zooma con l'IA sul visore del casco, si vede un riflesso». Foto: NASA, Apollo 11 (AS11-40-5903), pubblico dominio.*
+
 Si apre dal visualizzatore con il pulsante **Griglia IA**, con il tasto **G** o dal menu del tasto destro (**Griglia IA...**). Lavora sull'immagine mostrata, con la rotazione già applicata. Non funziona con le GIF animate.
 
 ## La scacchiera
