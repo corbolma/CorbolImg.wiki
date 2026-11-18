@@ -2,7 +2,7 @@
 
 # User guide
 
-CorbolImg opens as a **viewer**: double-click an image (if you chose it as the default app), use *Open with*, drag a file onto the window or use **Open** (Ctrl+O).
+CorbolImg opens as a **viewer**: double-click an image (if you chose it as the default app), use *Open with*, drag a file onto the window, use **Open** (Ctrl+O) or paste an image from the clipboard (Ctrl+V).
 
 ## Browsing images
 When you open an image, CorbolImg also loads the others in the same folder:
@@ -43,17 +43,25 @@ Open and close it with **I** or the ⓘ button. It shows:
 | R · Shift+R | rotate right / left | Del | move to Recycle Bin |
 | F11 · F · Esc | full screen | I | information |
 | F5 | slideshow | Ctrl+W | close |
-| G | [[AI grid|AI-grid]] | | |
+| G | [[AI grid|AI-grid]] | Ctrl+V | paste |
 
 **Ctrl+C** copies the image to the clipboard: you can paste it into another program or, as a file, into File Explorer. **Del** moves the file to the **Recycle Bin**, where it can be restored.
 
-**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Copy, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
+## Pasting from the clipboard
+**Ctrl+V** (or **Paste** in the ⋯ menu and the right-click menu) opens what you copied:
+- an **image copied in a program**: a screenshot (Win+Shift+S), an image copied from the browser, Paint, Word...;
+- **files copied** in File Explorer (Ctrl+C): they open as if you had chosen them with Open.
+
+The pasted image opens as a **temporary file** (PNG, keeping any transparency). To keep it use **Save as** (Ctrl+S), which suggests the *Pictures* folder; you can also convert it or open it in the [[AI grid|AI-grid]]. Pasted images you don't save are **deleted after 7 days**. If you paste more than one, ← → moves between them.
+
+**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Copy, Paste, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
 
 ## ⋯ menu
 | Item | What it does |
 |---|---|
 | **Show in File Explorer** | opens the folder with the file selected |
 | **Copy** | same as Ctrl+C |
+| **Paste** | same as Ctrl+V |
 | **Slideshow** | same as F5 |
 | **Set as default image viewer...** | opens *Settings → Default apps → CorbolImg* |
 | **Lingua / Language** | automatic (Windows language), Italian, English or another included language |

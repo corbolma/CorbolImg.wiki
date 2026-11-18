@@ -16,7 +16,7 @@ CorbolImg converte le immagini in due modi.
 
 Da **Esplora file**: seleziona le immagini → tasto destro → **Invia a → CorbolImg** (su Windows 11: *Mostra altre opzioni → Invia a*). Il convertitore si apre già con i file selezionati.
 
-Nella finestra puoi aggiungere altre immagini con **+ Immagini**, **+ Cartella** o trascinandole dentro; **Rimuovi** e **Svuota elenco** tolgono le voci.
+Nella finestra puoi aggiungere altre immagini con **+ Immagini**, **+ Cartella**, trascinandole dentro o incollandole con **Ctrl+V** (file copiati in Esplora file, o un'immagine copiata da un altro programma: i file convertiti da un'immagine incollata vanno in *Immagini* se non scegli un'altra cartella); **Rimuovi** e **Svuota elenco** tolgono le voci.
 
 ![Il convertitore](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/convertitore.png)
 

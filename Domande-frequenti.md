@@ -33,6 +33,9 @@ Con **Salva in → Stessa cartella dell'originale** i file sono accanto agli ori
 ### Ho eliminato un'immagine per errore
 **Canc** sposta il file nel **Cestino**: aprilo dal desktop e scegli *Ripristina*.
 
+### Ho incollato un'immagine: dov'è finita?
+Un'immagine incollata con **Ctrl+V** da un altro programma è un file temporaneo in `%LOCALAPPDATA%\CorbolImg\Appunti` e viene cancellata dopo 7 giorni. Per tenerla aprila e usa **Salva come** (Ctrl+S). Vedi [[Guida utente|Guida-utente]].
+
 ### Come aggiorno CorbolImg?
 Menu **⋯ → Controlla aggiornamenti**. Se c'è una versione nuova, CorbolImg scarica l'installer dalla pagina [Releases](https://github.com/corbolma/CorbolImg/releases), controlla che lo SHA-256 sia quello pubblicato nelle note della release e lo avvia: l'installer chiude CorbolImg, la aggiorna e mantiene le impostazioni. Con **Controlla automaticamente** il controllo avviene una volta al giorno e, se c'è una novità, compare un avviso nella finestra e in cima al menu ⋯ la voce *Aggiorna a CorbolImg X.Y.Z...*.
 

@@ -33,6 +33,9 @@ With **Save to → Same folder as the original** the files are next to the origi
 ### I deleted an image by mistake
 **Del** moves the file to the **Recycle Bin**: open it from the desktop and choose *Restore*.
 
+### I pasted an image: where did it go?
+An image pasted with **Ctrl+V** from another program is a temporary file in `%LOCALAPPDATA%\CorbolImg\Appunti` and is deleted after 7 days. To keep it, open it and use **Save as** (Ctrl+S). See [[User guide|User-guide]].
+
 ### How do I update CorbolImg?
 Menu **⋯ → Check for updates**. If there is a new version, CorbolImg downloads the installer from the [Releases](https://github.com/corbolma/CorbolImg/releases) page, checks that its SHA-256 matches the one published in the release notes and runs it: the installer closes CorbolImg, updates it and keeps the settings. With **Check automatically** the check runs once a day and, if there is something new, a notice appears in the window and *Update to CorbolImg X.Y.Z...* appears at the top of the ⋯ menu.
 

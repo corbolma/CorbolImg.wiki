@@ -16,7 +16,7 @@ CorbolImg converts images in two ways.
 
 From **File Explorer**: select the images → right-click → **Send to → CorbolImg** (on Windows 11: *Show more options → Send to*). The converter opens with the selected files already in it.
 
-In the window you can add more images with **+ Images**, **+ Folder** or by dragging them in; **Remove** and **Clear list** take entries out.
+In the window you can add more images with **+ Images**, **+ Folder**, by dragging them in or by pasting them with **Ctrl+V** (files copied in File Explorer, or an image copied from another program: files converted from a pasted image go to *Pictures* unless you choose another folder); **Remove** and **Clear list** take entries out.
 
 ![The converter](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/convertitore.png)
 *The converter (Italian interface).*

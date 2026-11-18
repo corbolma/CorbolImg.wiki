@@ -2,7 +2,7 @@
 
 # Guida utente
 
-CorbolImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra o con **Apri** (Ctrl+O).
+CorbolImg si apre come **visualizzatore**: con un doppio clic su un'immagine (se l'hai scelta come app predefinita), da *Apri con*, trascinando un file sulla finestra, con **Apri** (Ctrl+O) o incollando un'immagine dagli appunti (Ctrl+V).
 
 ## Scorrere le immagini
 Quando apri un'immagine, CorbolImg carica anche le altre della stessa cartella:
@@ -43,17 +43,25 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 | R · Shift+R | ruota a destra / sinistra | Canc | sposta nel Cestino |
 | F11 · F · Esc | schermo intero | I | informazioni |
 | F5 | presentazione | Ctrl+W | chiudi |
-| G | [[Griglia IA|Griglia-IA]] | | |
+| G | [[Griglia IA|Griglia-IA]] | Ctrl+V | incolla |
 
 **Ctrl+C** copia l'immagine negli appunti: puoi incollarla in un altro programma oppure, come file, in Esplora file. **Canc** sposta il file nel **Cestino**, da dove si può recuperare.
 
-Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Copia, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
+## Incollare dagli appunti
+**Ctrl+V** (o **Incolla** nel menu ⋯ e nel menu del tasto destro) apre quello che hai copiato:
+- un'**immagine copiata da un programma**: cattura dello schermo (Win+Shift+S), immagine copiata dal browser, da Paint, da Word...;
+- **file copiati** in Esplora file (Ctrl+C): si aprono come se li avessi scelti con Apri.
+
+L'immagine incollata si apre come **file temporaneo** (PNG, con l'eventuale trasparenza). Per tenerla usa **Salva come** (Ctrl+S), che propone la cartella *Immagini*; da lì puoi anche convertirla o aprirla nella [[Griglia IA|Griglia-IA]]. Le immagini incollate e non salvate vengono **cancellate dopo 7 giorni**. Se ne incolli più di una, con ← → passi dall'una all'altra.
+
+Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Copia, Incolla, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
 
 ## Menu ⋯
 | Voce | Cosa fa |
 |---|---|
 | **Mostra in Esplora file** | apre la cartella con il file selezionato |
 | **Copia** | come Ctrl+C |
+| **Incolla** | come Ctrl+V |
 | **Presentazione** | come F5 |
 | **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → CorbolImg* |
 | **Lingua / Language** | automatica (lingua di Windows), italiano, inglese o un'altra lingua inclusa |
