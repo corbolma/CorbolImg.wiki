@@ -63,6 +63,35 @@ The panel shows the reply and the actions carried out (▸ Enhance C2 ×2, ▸ S
 
 Tiles saved by the assistant go to the **folder of the original image** (if it cannot write there, to *Pictures*), with a new name that never overwrites anything.
 
+### Commands to zoom in and enhance a tile
+The **Commands** link next to *Settings* (or typing **?**, *help* or *commands* in the box) lists in the assistant panel what you can ask, without calling the AI. You don't need the exact words: the assistant understands your own phrasing too.
+
+| Ask | What happens |
+|---|---|
+| *zoom into C4* | opens the tile, which becomes a new board you can divide again |
+| *enhance C4* (*×2*, *×3*, *×4*, *with the drawing model*) | Real-ESRGAN enlarges it and rebuilds the detail |
+| *zoom with AI into C4* | enhances it and then opens it, to go even deeper |
+| *divide into 4×4*, *2×2 grid* | changes the board of the current level |
+| *find the plate and make it readable*, *zoom on the face* | if the assistant sees the image, it picks the tiles itself |
+| *sharpen*, *remove the noise*, *auto levels* | edits for dull, blurry or grainy photos |
+| *go back*, *whole image*, *save C4 as PNG* | moves between levels and saves |
+
+### Like in Blade Runner
+In the film **Blade Runner** (Ridley Scott, 1982) Rick Deckard examines a photograph with the **Esper** machine by giving spoken orders: he zooms in, moves around, zooms in again, until he finds what he is looking for in a reflection and asks for a hard copy. In the AI grid you can do the same, by voice too with [dictation](#dictating-the-request):
+
+| Say | What happens |
+|---|---|
+| *enhance* | enhances the selected tile and goes into it |
+| *track right* (left, up and down too) | moves to the next tile |
+| *center in on the window* | selects the tile with what you name |
+| *pull back* | back to the previous level |
+| *stop* | the assistant stops |
+| *give me a hard copy* | saves the tile |
+
+Try: *"Zoom into B3. Enhance. Track right. Enhance again. Stop. Give me a hard copy."* Deckard's numbers work too (*enhance 224 to 176*): the assistant keeps going from the selected tile.
+
+Unlike in the film, the AI rebuilds **plausible** detail but cannot reveal what is not in the photo: an unreadable plate is still a guess after enhancing.
+
 ### Dictating the request
 The 🎤 button next to **Send** opens **Windows voice typing** (the same as Win+H): speak, the text appears in the box, then press **Send**. Pressing **Win+H** while typing in the box works too.
 

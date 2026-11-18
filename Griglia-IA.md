@@ -61,6 +61,35 @@ Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**.
 
 Nel riquadro compaiono la risposta e le azioni eseguite (▸ Migliora C2 ×2, ▸ Suddivide C2, ▸ Salvato: ...). Alla richiesta successiva l'assistente sa com'è andata, quindi puoi continuare a parole: *ora fai lo stesso con D4*. **Stop** interrompe.
 
+### Comandi per ingrandire e migliorare un riquadro
+Il link **Comandi** accanto a *Impostazioni* (oppure scrivere **?**, *aiuto* o *comandi* nella casella) mostra nel riquadro dell'assistente l'elenco di cosa puoi chiedere, senza interpellare l'IA. Non serve usare le parole esatte: l'assistente capisce anche frasi tue.
+
+| Chiedi | Cosa succede |
+|---|---|
+| *zooma su C4* | apre il riquadro, che diventa una nuova scacchiera da suddividere ancora |
+| *migliora C4* (*×2*, *×3*, *×4*, *con il modello disegni*) | Real-ESRGAN lo ingrandisce e ricostruisce i dettagli |
+| *zooma con l'IA su C4* | lo migliora e poi lo apre, per scendere ancora più in profondità |
+| *dividi in 4×4*, *griglia 2×2* | cambia la scacchiera del livello attuale |
+| *trova la targa e rendila leggibile*, *zooma sul volto* | se l'assistente vede l'immagine, sceglie lui i riquadri |
+| *più nitido*, *togli il rumore*, *livelli automatici* | ritocchi per foto spente, sfocate o granulose |
+| *torna indietro*, *immagine intera*, *salva C4 in PNG* | si muove fra i livelli e salva |
+
+### Come in Blade Runner
+Nel film **Blade Runner** (Ridley Scott, 1982) Rick Deckard esamina una fotografia con la macchina **Esper** dando ordini a voce: ingrandisce, si sposta, ingrandisce ancora, finché in un riflesso trova quello che cerca e ne chiede una copia stampata. Nella Griglia IA puoi fare lo stesso, anche a voce con la [dettatura](#dettare-la-richiesta):
+
+| Deckard | Nella Griglia IA | Cosa succede |
+|---|---|---|
+| *enhance* | *migliora* | migliora il riquadro selezionato e ci entra |
+| *track right* | *spostati a destra* (anche sinistra, su, giù) | passa al riquadro accanto |
+| *center in* | *centra sulla finestra* | seleziona il riquadro con quello che nomini |
+| *pull back* | *tira indietro* | torna al livello precedente |
+| *stop* | *stop* | l'assistente si ferma |
+| *give me a hard copy* | *dammi una copia* | salva il riquadro |
+
+Prova: *«Zooma su B3. Migliora. Spostati a destra. Migliora ancora. Stop. Dammi una copia.»* L'assistente capisce anche i comandi in inglese, numeri compresi (*enhance 224 to 176*).
+
+A differenza del film, l'IA ricostruisce dettagli **plausibili** ma non può far comparire quello che nella foto non c'è: una targa illeggibile, dopo il miglioramento, resta un'ipotesi.
+
 ### Dettare la richiesta
 Il pulsante 🎤 accanto a **Invia** apre la **dettatura vocale di Windows** (la stessa di Win+H): parla, il testo compare nella casella, poi premi **Invia**. Funziona anche premendo **Win+H** mentre scrivi nella casella.
 
