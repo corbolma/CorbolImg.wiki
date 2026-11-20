@@ -50,3 +50,6 @@ Real-ESRGAN usa la scheda video tramite Vulkan: aggiorna i driver della scheda v
 
 ### Posso usare l'assistente senza chiave API?
 Sì, con **Claude Code** installato e un abbonamento Claude: è il servizio predefinito. In alternativa l'API di Claude o un servizio compatibile OpenAI, anche locale (Ollama, LM Studio) con un modello che vede le immagini. Vedi [[Griglia IA|Griglia-IA#quale-assistente]].
+
+### Ho due abbonamenti Claude con utenze diverse: posso scegliere quale usare?
+Sì: in **Impostazioni**, sotto Claude Code, la riga **Account** sceglie il login. *Aggiungi...* crea un secondo account e apre Claude Code per il login; *Accedi di nuovo...* rifà il login dell'account scelto. L'email dell'account in uso si vede nell'elenco. Vedi [[Griglia IA|Griglia-IA#più-account-claude-code]].

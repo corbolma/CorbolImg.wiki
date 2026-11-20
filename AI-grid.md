@@ -108,6 +108,14 @@ Choose it with **Settings** in the Assistant panel.
 
 Keys are stored in `settings.txt`, encrypted with Windows DPAPI: only your user on this PC can read them.
 
+#### Several Claude Code accounts
+If you have two subscriptions on two different accounts, the **Account** row below the model chooses which login Claude Code runs with in CorbolImg (since version 1.8.0):
+- **Default**: the account you logged in with in Claude Code, the same as in the terminal;
+- **Add...**: type a name (e.g. `work`); CorbolImg creates the folder `%USERPROFILE%\.claude-work` and opens Claude Code in a window: log in with the other account and close the window. When you reopen the list the email appears;
+- **Log in again...**: reopens Claude Code on the chosen account to log in again or switch user (type `/login`). If the browser signs in with the wrong account, sign out of claude.ai or open the link in a private window.
+
+Each account is a Claude Code configuration folder (`CLAUDE_CONFIG_DIR` variable, set only for CorbolImg's `claude -p`): the folders are shared with the other Corbol apps and each app remembers its own choice. The email of the account in use is shown in the *Account* menu, in the service description in the Assistant pane and in the "is thinking..." line; if you are not logged in it says "not logged in". The email is not sent to the assistant.
+
 ### What the assistant receives
 - the text you write;
 - the current situation: file name, level, grid, selected tile, tiles already enhanced, outcome of the previous actions;
@@ -132,6 +140,6 @@ The original image and the enhanced tiles are **never** sent: enhancement always
 
 **Tile too large**: the result would exceed 80 megapixels. Choose a smaller enlargement, increase columns and rows, or subdivide the tile.
 
-**Claude Code closed without replying**: open a terminal, type `claude` and log in; then try again.
+**Claude Code closed without replying**: open a terminal, type `claude` and log in; then try again. If you use an account other than the default one, press *Log in again...* in Settings.
 
 **The Real-ESRGAN download fails**: it needs access to `github.com` and `objects.githubusercontent.com`. Alternatively download [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) manually and extract `realesrgan-ncnn-vulkan.exe`, the DLLs and the `models` folder into `%LOCALAPPDATA%\CorbolImg\realesrgan`.

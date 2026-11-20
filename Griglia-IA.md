@@ -108,6 +108,14 @@ Si sceglie con **Impostazioni** nel riquadro Assistente.
 
 Le chiavi sono salvate in `settings.txt` cifrate con DPAPI di Windows: le legge solo il tuo utente su questo PC.
 
+#### Più account Claude Code
+Se hai due abbonamenti con due utenze diverse, la riga **Account** sotto il modello sceglie con quale login gira Claude Code in CorbolImg (dalla versione 1.8.0):
+- **Predefinito**: l'account con cui hai fatto il login in Claude Code, lo stesso del terminale;
+- **Aggiungi...**: scrivi un nome (es. `lavoro`); CorbolImg crea la cartella `%USERPROFILE%\.claude-lavoro` e apre Claude Code in una finestra: fai il login con l'altra utenza e chiudi la finestra. Riaprendo l'elenco compare l'email;
+- **Accedi di nuovo...**: riapre Claude Code sull'account scelto per rifare il login o cambiare utenza (scrivi `/login`). Se il browser entra con l'account sbagliato, esci da claude.ai o apri il link in una finestra in incognito.
+
+Ogni account è una cartella di configurazione di Claude Code (variabile `CLAUDE_CONFIG_DIR`, impostata solo per il `claude -p` di CorbolImg): le cartelle sono condivise con le altre app Corbol e ogni app ricorda la sua scelta. L'email dell'account in uso si vede nel menu *Account*, nella descrizione del servizio nel riquadro Assistente e nella riga "sta pensando..."; se il login non è fatto c'è scritto "login non fatto". L'email non viene mandata all'assistente.
+
 ### Cosa riceve l'assistente
 - il testo che scrivi;
 - la situazione attuale: nome del file, livello, griglia, riquadro selezionato, riquadri già migliorati, esito delle azioni precedenti;
@@ -132,6 +140,6 @@ L'immagine originale e i riquadri migliorati **non** vengono mai inviati: il mig
 
 **Riquadro troppo grande**: il risultato supererebbe 80 megapixel. Scegli un ingrandimento minore, aumenta colonne e righe, oppure suddividi il riquadro.
 
-**Claude Code si è chiuso senza rispondere**: apri un terminale, scrivi `claude` e fai il login; poi riprova.
+**Claude Code si è chiuso senza rispondere**: apri un terminale, scrivi `claude` e fai il login; poi riprova. Se usi un account diverso dal predefinito, premi *Accedi di nuovo...* nelle Impostazioni.
 
 **Il download di Real-ESRGAN non riesce**: serve l'accesso a `github.com` e `objects.githubusercontent.com`. In alternativa scarica a mano [realesrgan-ncnn-vulkan-20220424-windows.zip](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) ed estrai `realesrgan-ncnn-vulkan.exe`, le DLL e la cartella `models` in `%LOCALAPPDATA%\CorbolImg\realesrgan`.

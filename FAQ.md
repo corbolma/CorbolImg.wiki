@@ -50,3 +50,6 @@ Real-ESRGAN uses the graphics card through Vulkan: update your graphics drivers 
 
 ### Can I use the assistant without an API key?
 Yes, with **Claude Code** installed and a Claude subscription: it is the default service. Alternatively the Claude API or an OpenAI-compatible service, local ones too (Ollama, LM Studio), with a model that can see images. See [[AI grid|AI-grid#which-assistant]].
+
+### I have two Claude subscriptions on different accounts: can I choose which one to use?
+Yes: in **Settings**, under Claude Code, the **Account** row chooses the login. *Add...* creates a second account and opens Claude Code to log in; *Log in again...* redoes the login of the chosen account. The email of the account in use is shown in the list. See [[AI grid|AI-grid#several-claude-code-accounts]].
