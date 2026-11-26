@@ -3,6 +3,7 @@
 **Italiano**
 - [Installazione](Installazione)
 - [Guida utente](Guida-utente)
+- [App Corbol](App-Corbol)
 - [Convertitore](Convertitore)
 - [Griglia IA](Griglia-IA)
 - [Formati supportati](Formati-supportati)
@@ -14,6 +15,7 @@
 **[English](English)**
 - [Installation](Installation)
 - [User guide](User-guide)
+- [Corbol apps](Corbol-apps)
 - [Converter](Converter)
 - [AI grid](AI-grid)
 - [Supported formats](Supported-formats)
