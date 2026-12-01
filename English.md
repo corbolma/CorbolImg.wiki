@@ -26,7 +26,7 @@ Interface in **English and Italian**; more languages can be added with a text fi
 - [[User guide|User-guide]]: the viewer, keys and menu
 - [[Converter]]: Save as, batch conversion, downscaling, estimated size
 - [[AI grid|AI-grid]]: chessboard, tile enhancement with Real-ESRGAN, zoom and assistant
-- [[Create with AI|Create-with-AI]]: an image from scratch, drawn by the assistant and fixed in words
+- [[Create with AI|Create-with-AI]]: an image from scratch, drawn by the assistant and fixed in words; also **editing a photo** (titles, arrows, frames, retouching, cropping)
 - [[Supported formats|Supported-formats]]: what it opens, what it saves and which Windows extensions you need
 - [[FAQ]]: SmartScreen, HEIC photos that won't open, default app...
 - [[Enterprise deployment|Enterprise-deployment]]: silent install and notes for IT

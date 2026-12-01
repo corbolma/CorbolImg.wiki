@@ -44,7 +44,7 @@ Open and close it with **I** or the ⓘ button. It shows:
 | F11 · F · Esc | full screen | I | information |
 | F5 | slideshow | Ctrl+W | close |
 | G | [[AI grid|AI-grid]] | Ctrl+V | paste |
-| Ctrl+N | [[Create with AI|Create-with-AI]] | | |
+| Ctrl+N | [[Create with AI|Create-with-AI]] | Ctrl+M | [[edit with AI|Create-with-AI#editing-a-photo]] |
 
 **Ctrl+C** copies the image to the clipboard: you can paste it into another program or, as a file, into File Explorer. **Del** moves the file to the **Recycle Bin**, where it can be restored.
 
@@ -55,7 +55,7 @@ Open and close it with **I** or the ⓘ button. It shows:
 
 The pasted image opens as a **temporary file** (PNG, keeping any transparency). To keep it use **Save as** (Ctrl+S), which suggests the *Pictures* folder; you can also convert it or open it in the [[AI grid|AI-grid]]. Pasted images you don't save are **deleted after 7 days**. If you paste more than one, ← → moves between them.
 
-**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Create an image with AI, Copy, Paste, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
+**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Edit with AI, Create an image with AI, Copy, Paste, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
 
 ## ⋯ menu
 | Item | What it does |

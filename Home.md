@@ -26,7 +26,7 @@ Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di
 - [[Guida utente|Guida-utente]]: il visualizzatore, i tasti e il menu
 - [[Convertitore]]: Salva come, conversione di più immagini, riduzione, peso previsto
 - [[Griglia IA|Griglia-IA]]: scacchiera, miglioramento dei riquadri con Real-ESRGAN, zoom e assistente
-- [[Crea con l'IA|Crea-con-IA]]: un'immagine da zero, disegnata dall'assistente e corretta a parole
+- [[Crea con l'IA|Crea-con-IA]]: un'immagine da zero, disegnata dall'assistente e corretta a parole; anche la **modifica di una foto** (titoli, frecce, cornici, ritocchi, ritaglio)
 - [[Formati supportati|Formati-supportati]]: cosa apre, cosa salva e quali estensioni di Windows servono
 - [[Domande frequenti|Domande-frequenti]]: SmartScreen, foto HEIC che non si aprono, app predefinita...
 - [[Distribuzione aziendale|Distribuzione-aziendale]]: installazione silenziosa e note per l'IT
