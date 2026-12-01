@@ -51,7 +51,7 @@ Formats: the same as *Save as* (see [[Supported formats|Supported-formats]]).
 The top bar shows where you are, for example **F3 › B2 (AI ×4) · 1760×1760**. **Back** (Backspace) returns to the previous level, **Whole image** to the first.
 
 ## The assistant
-In the **Assistant** panel write what you want to do and press **Enter** or **Send**. The assistant looks at the chessboard, decides the steps and has CorbolImg carry them out. For example:
+In the **Assistant** panel write what you want to do and press **Enter** or **Ask**. The assistant looks at the chessboard, decides the steps and has CorbolImg carry them out. For example:
 
 - *enhance F3 and save it as JPEG*
 - *divide into 4×4 and zoom with AI on B2*
@@ -93,7 +93,19 @@ Try: *"Zoom into B3. Enhance. Track right. Enhance again. Stop. Give me a hard c
 Unlike in the film, the AI rebuilds **plausible** detail but cannot reveal what is not in the photo: an unreadable plate is still a guess after enhancing.
 
 ### Dictating the request
-The 🎤 button next to **Send** opens **Windows voice typing** (the same as Win+H): speak, the text appears in the box, then press **Send**. Pressing **Win+H** while typing in the box works too.
+The **Dictate** button below the request opens **Windows voice typing** (the same as Win+H): speak, the text appears in the box, then press **Ask**. Pressing **Win+H** while typing in the box works too.
+
+### Buttons below the request
+*Since CorbolImg 1.11.1, as in CorbolPrompt.*
+
+| Button | What it does |
+|---|---|
+| **Dictate** | Windows voice typing (Win+H) |
+| **Recent** | the last questions asked (in the [[Create|Create-with-AI]] pad too), to pick up with a click; at the bottom *Clear the question history*. **↑/↓** in the box browse the same questions |
+| **New chat** | the assistant forgets the conversation; the chessboard and the enhanced tiles stay |
+| **Ask** · **Stop** | sends the request; while the assistant works it becomes *Stop* |
+
+While you wait for the answer, **Writing… 12 s · Claude Code** appears above the box; when the answer arrives and CorbolImg runs the actions (for example a Real-ESRGAN enhancement) it becomes **Working…**.
 
 Recognition is done by Windows, not by CorbolImg, which does not access the microphone. If Windows says voice typing is not available, turn on *Settings → Privacy & security → Speech → **Online speech recognition***.
 
@@ -131,7 +143,8 @@ The original image and the enhanced tiles are **never** sent: enhancement always
 | Backspace | back |
 | E | enhance with AI |
 | Ctrl+S | save tile |
-| Win+H · 🎤 | dictate the request to the assistant |
+| Win+H · Dictate | dictate the request to the assistant |
+| ↑ · ↓ in the request | previous questions |
 | Esc | cancel the operation in progress |
 | Ctrl+W | close the window |
 

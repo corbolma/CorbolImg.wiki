@@ -51,7 +51,7 @@ Formati: gli stessi di *Salva come* (vedi [[Formati supportati|Formati-supportat
 In alto si vede dove sei, ad esempio **F3 › B2 (IA ×4) · 1760×1760**. **Indietro** (Backspace) torna al livello precedente, **Immagine intera** al primo.
 
 ## L'assistente
-Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Invia**. L'assistente guarda la scacchiera, decide i passi e li fa eseguire a CorbolImg. Per esempio:
+Nel riquadro **Assistente** scrivi cosa vuoi fare e premi **Invio** o **Chiedi**. L'assistente guarda la scacchiera, decide i passi e li fa eseguire a CorbolImg. Per esempio:
 
 - *migliora F3 e salvalo in JPEG*
 - *dividi in 4×4 e zooma con l'IA su B2*
@@ -91,7 +91,19 @@ Prova: *«Zooma su B3. Migliora. Spostati a destra. Migliora ancora. Stop. Dammi
 A differenza del film, l'IA ricostruisce dettagli **plausibili** ma non può far comparire quello che nella foto non c'è: una targa illeggibile, dopo il miglioramento, resta un'ipotesi.
 
 ### Dettare la richiesta
-Il pulsante 🎤 accanto a **Invia** apre la **dettatura vocale di Windows** (la stessa di Win+H): parla, il testo compare nella casella, poi premi **Invia**. Funziona anche premendo **Win+H** mentre scrivi nella casella.
+Il pulsante **Detta** sotto la richiesta apre la **dettatura vocale di Windows** (la stessa di Win+H): parla, il testo compare nella casella, poi premi **Chiedi**. Funziona anche premendo **Win+H** mentre scrivi nella casella.
+
+### Pulsanti sotto la richiesta
+*Da CorbolImg 1.11.1, come in CorbolPrompt.*
+
+| Pulsante | Cosa fa |
+|---|---|
+| **Detta** | dettatura vocale di Windows (Win+H) |
+| **Recenti** | le ultime domande fatte (anche nel pad [[Crea|Crea-con-IA]]), da riprendere con un clic; in fondo *Cancella la cronologia delle domande*. Le stesse domande si sfogliano con **↑/↓** nella casella |
+| **Nuova chat** | l'assistente dimentica la conversazione; la scacchiera e i riquadri migliorati restano |
+| **Chiedi** · **Ferma** | invia la richiesta; mentre l'assistente lavora diventa *Ferma* |
+
+Mentre aspetti la risposta, sopra la casella compare **Sta scrivendo… 12 s · Claude Code**; quando la risposta arriva e CorbolImg esegue le azioni (per esempio un miglioramento con Real-ESRGAN) diventa **Sta lavorando…**.
 
 Il riconoscimento lo fa Windows, non CorbolImg, che non accede al microfono. Se Windows dice che la dettatura non è disponibile, attiva *Impostazioni → Privacy e sicurezza → Riconoscimento vocale → **Riconoscimento vocale online***.
 
@@ -131,7 +143,8 @@ L'immagine originale e i riquadri migliorati **non** vengono mai inviati: il mig
 | Backspace | indietro |
 | E | migliora con IA |
 | Ctrl+S | salva riquadro |
-| Win+H · 🎤 | detta la richiesta all'assistente |
+| Win+H · Detta | detta la richiesta all'assistente |
+| ↑ · ↓ nella richiesta | domande già fatte |
 | Esc | annulla l'operazione in corso |
 | Ctrl+W | chiudi la finestra |
 

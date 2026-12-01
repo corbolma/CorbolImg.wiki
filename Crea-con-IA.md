@@ -14,7 +14,7 @@ L'assistente non produce pixel: **disegna descrivendo la scena**, cioè la tela 
 Va benissimo per **poster, loghi, icone, biglietti di auguri, copertine, banner, sfondi, schemi e illustrazioni** in stile piatto o a strati. Le **foto realistiche** invece non si possono fare: l'assistente lo dice e propone una versione stilizzata.
 
 ## Cosa chiedere
-Scrivi o detta (🎤) con parole tue. Per cominciare:
+Scrivi o detta (pulsante **Detta**) con parole tue. Per cominciare:
 - *«un poster verticale con le montagne al tramonto in stile minimal e il titolo DOLOMITI»*
 - *«il logo di una gelateria che si chiama Polo Nord, blu e bianco»*
 - *«un biglietto di auguri quadrato con la scritta Buon Natale e dei fiocchi di neve»*
@@ -47,7 +47,7 @@ Il link **Comandi** (oppure scrivere **?**) mostra questi esempi nel riquadro de
 L'ultima immagine a cui stavi lavorando viene **ripresa** alla prossima apertura del pad; per ricominciare c'è **Nuova**.
 
 ## Assistente e privacy
-È lo stesso assistente della Griglia IA, con le stesse **Impostazioni**: Claude Code (predefinito), API di Claude o un servizio compatibile OpenAI. Vedi [[Quale assistente|Griglia-IA#quale-assistente]].
+È lo stesso assistente della Griglia IA, con gli stessi pulsanti sotto la richiesta (**Detta**, **Recenti**, **Nuova chat**, **Chiedi**/**Ferma**, vedi [[Pulsanti sotto la richiesta|Griglia-IA#pulsanti-sotto-la-richiesta]]) e le stesse **Impostazioni**: Claude Code (predefinito), API di Claude o un servizio compatibile OpenAI. Vedi [[Quale assistente|Griglia-IA#quale-assistente]].
 
 L'assistente riceve il testo che scrivi, la descrizione della scena che sta disegnando e, se nelle impostazioni lasci attivo l'invio dell'immagine, l'immagine ridotta (al massimo 1280 pixel). Il disegno avviene sul PC.
 
@@ -55,6 +55,7 @@ L'assistente riceve il testo che scrivi, la descrizione della scena che sta dise
 | Tasto | Azione |
 |---|---|
 | Invio · Shift+Invio | invia la richiesta · va a capo |
+| ↑ · ↓ nella richiesta | domande già fatte |
 | Ctrl+Z · Ctrl+Y | annulla · ripeti |
 | Ctrl+S | salva |
 | Esc | ferma l'assistente |

@@ -14,7 +14,7 @@ The assistant does not output pixels: it **draws by describing the scene**, that
 It is great for **posters, logos, icons, greeting cards, covers, banners, backgrounds, diagrams and illustrations** in a flat or layered style. **Realistic photos** are not possible: the assistant says so and offers a stylized version.
 
 ## What to ask
-Type or dictate (🎤) in your own words. To start:
+Type or dictate (**Dictate** button) in your own words. To start:
 - *"a portrait poster with mountains at sunset in a minimal style and the title DOLOMITES"*
 - *"a logo for an ice cream shop called North Pole, blue and white"*
 - *"a square greeting card that says Merry Christmas with snowflakes"*
@@ -47,7 +47,7 @@ The **Commands** link (or typing **?**) shows these examples in the assistant pa
 The last image you were working on is **picked up** the next time you open the pad; **New** starts over.
 
 ## Assistant and privacy
-It is the same assistant as the AI grid, with the same **Settings**: Claude Code (default), the Claude API or an OpenAI-compatible service. See [[Which assistant|AI-grid#which-assistant]].
+It is the same assistant as the AI grid, with the same buttons below the request (**Dictate**, **Recent**, **New chat**, **Ask**/**Stop**, see [[Buttons below the request|AI-grid#buttons-below-the-request]]) and the same **Settings**: Claude Code (default), the Claude API or an OpenAI-compatible service. See [[Which assistant|AI-grid#which-assistant]].
 
 The assistant gets the text you write, the description of the scene it is drawing and, if you leave image sending on in the settings, the reduced image (1280 pixels at most). Rendering happens on your PC.
 
@@ -55,6 +55,7 @@ The assistant gets the text you write, the description of the scene it is drawin
 | Key | Action |
 |---|---|
 | Enter · Shift+Enter | send the request · new line |
+| ↑ · ↓ in the request | previous questions |
 | Ctrl+Z · Ctrl+Y | undo · redo |
 | Ctrl+S | save |
 | Esc | stop the assistant |
