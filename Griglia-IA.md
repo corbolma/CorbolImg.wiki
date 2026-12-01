@@ -6,6 +6,8 @@
 
 La **Griglia IA** divide l'immagine come una scacchiera e permette di **migliorare con l'intelligenza artificiale** un riquadro alla volta, salvarlo da solo o **zoomare** dentro di lui dividendolo di nuovo. Si può fare con i pulsanti oppure chiedendolo a parole all'**assistente**.
 
+> 🔍 **Come in *Blade Runner*:** *«Zooma su B3. Migliora. Spostati a destra. Migliora ancora. Dammi una copia.»* Si può dire così, anche a voce: vedi [[Come in Blade Runner|Griglia-IA#come-in-blade-runner]].
+
 ![La Griglia IA: l'assistente ha diviso la foto in 3×3, migliorato con l'IA il riquadro del casco e ci è entrato](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/griglia.jpg)
 *Richiesta all'assistente: «zooma con l'IA sul visore del casco, si vede un riflesso». Foto: NASA, Apollo 11 (AS11-40-5903), pubblico dominio.*
 

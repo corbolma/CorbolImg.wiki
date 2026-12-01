@@ -6,6 +6,8 @@
 
 The **AI grid** divides the image like a chessboard and lets you **enhance with artificial intelligence** one tile at a time, save it on its own or **zoom** into it by dividing it again. You can do it with the buttons or by asking the **assistant** in plain words.
 
+> 🔍 **Like in *Blade Runner*:** *"Zoom into B3. Enhance. Track right. Enhance again. Give me a hard copy."* You can say it just like that, by voice too: see [[Like in Blade Runner|AI-grid#like-in-blade-runner]].
+
 ![The AI grid: the assistant divided the photo 3×3, enhanced the helmet tile with AI and zoomed into it](https://raw.githubusercontent.com/corbolma/CorbolImg/main/docs/griglia.jpg)
 *Request to the assistant: "zoom with AI on the helmet visor, there's a reflection" (Italian interface). Photo: NASA, Apollo 11 (AS11-40-5903), public domain.*
 
