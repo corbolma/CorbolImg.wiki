@@ -43,7 +43,7 @@ Menu **⋯ → Check for updates**. If there is a new version, CorbolImg downloa
 AppImg was renamed CorbolImg in version 1.4.0. Updating AppImg installs CorbolImg, keeping all settings: see [[Moving from AppImg to CorbolImg|Installation#moving-from-appimg-to-corbolimg]].
 
 ### Does CorbolImg send my images anywhere?
-No. CorbolImg works on your PC and collects no data. The only connections are: the update check to `api.github.com`, when you ask for it or if you turn on the automatic one; the Real-ESRGAN download from GitHub, once and after you confirm; in the [[AI grid|AI-grid]], the requests to the assistant you chose, which gets the text you write and a reduced view of the grid (this can be turned off). Tile enhancement always happens on your PC. The GPS location link opens OpenStreetMap only if you click it. Dictation (🎤) is Windows' own: CorbolImg does not use the microphone.
+No. CorbolImg works on your PC and collects no data. The only connections are: the update check to `api.github.com`, when you ask for it or if you turn on the automatic one; the Real-ESRGAN download from GitHub, once and after you confirm; in the [[AI grid|AI-grid]], the requests to the assistant you chose, which gets the text you write and a reduced view of the grid (this can be turned off); likewise in the [[Create|Create-with-AI]] pad it gets the text, the scene it is drawing and the reduced image. Tile enhancement always happens on your PC. The GPS location link opens OpenStreetMap only if you click it. Dictation (🎤) is Windows' own: CorbolImg does not use the microphone.
 
 ### The AI grid says Real-ESRGAN produced no result
 Real-ESRGAN uses the graphics card through Vulkan: update your graphics drivers (Intel, AMD or NVIDIA). See [[AI grid|AI-grid#troubleshooting]].

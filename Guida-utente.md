@@ -44,6 +44,7 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 | F11 · F · Esc | schermo intero | I | informazioni |
 | F5 | presentazione | Ctrl+W | chiudi |
 | G | [[Griglia IA|Griglia-IA]] | Ctrl+V | incolla |
+| Ctrl+N | [[Crea con l'IA|Crea-con-IA]] | | |
 
 **Ctrl+C** copia l'immagine negli appunti: puoi incollarla in un altro programma oppure, come file, in Esplora file. **Canc** sposta il file nel **Cestino**, da dove si può recuperare.
 
@@ -54,7 +55,7 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 
 L'immagine incollata si apre come **file temporaneo** (PNG, con l'eventuale trasparenza). Per tenerla usa **Salva come** (Ctrl+S), che propone la cartella *Immagini*; da lì puoi anche convertirla o aprirla nella [[Griglia IA|Griglia-IA]]. Le immagini incollate e non salvate vengono **cancellate dopo 7 giorni**. Se ne incolli più di una, con ← → passi dall'una all'altra.
 
-Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Copia, Incolla, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
+Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Crea un'immagine con l'IA, Copia, Incolla, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
 
 ## Menu ⋯
 | Voce | Cosa fa |

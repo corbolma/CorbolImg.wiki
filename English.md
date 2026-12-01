@@ -12,7 +12,8 @@
 - saves in another format or converts **many images at once**, showing **beforehand** how big they will be
 - converts straight from File Explorer with **Send to → CorbolImg**
 - **AI grid**: divides the image like a chessboard, **enhances with AI** one tile (A1, F3...), saves it or zooms into it; also by plain requests to an **assistant** (Claude), typed or dictated
-- no administrator rights needed, and images stay on your PC (the AI grid assistant only gets a reduced view, and only if you use it)
+- **Create with AI**: an image from scratch (poster, logo, card, cover...) described in words to the assistant, which draws and fixes it; it also saves as SVG
+- no administrator rights needed, and images stay on your PC (the assistant of the AI grid and of the Create pad only gets a reduced view, and only if you use it)
 
 Interface in **English and Italian**; more languages can be added with a text file.
 
@@ -25,6 +26,7 @@ Interface in **English and Italian**; more languages can be added with a text fi
 - [[User guide|User-guide]]: the viewer, keys and menu
 - [[Converter]]: Save as, batch conversion, downscaling, estimated size
 - [[AI grid|AI-grid]]: chessboard, tile enhancement with Real-ESRGAN, zoom and assistant
+- [[Create with AI|Create-with-AI]]: an image from scratch, drawn by the assistant and fixed in words
 - [[Supported formats|Supported-formats]]: what it opens, what it saves and which Windows extensions you need
 - [[FAQ]]: SmartScreen, HEIC photos that won't open, default app...
 - [[Enterprise deployment|Enterprise-deployment]]: silent install and notes for IT
