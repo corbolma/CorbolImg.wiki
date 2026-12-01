@@ -66,6 +66,8 @@ Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia
 | **Presentazione** | come F5 |
 | **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → CorbolImg* |
 | **Lingua / Language** | automatica (lingua di Windows), italiano, inglese o un'altra lingua inclusa |
+| **Benvenuto...** | la presentazione del primo avvio: visualizzatore, convertitore, Griglia IA alla *Blade Runner*, Crea e Modifica con l'IA |
+| **Guida (wiki)** | apre questa wiki, nella lingua dell'app |
 | **Controlla aggiornamenti** | cerca una nuova versione su GitHub; vedi [[Installazione]] |
 | **Controlla automaticamente (una volta al giorno)** | spento di default |
 | **Pagina del progetto (GitHub)** | apre il sito del progetto |

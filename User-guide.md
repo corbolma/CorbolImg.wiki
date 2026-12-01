@@ -66,6 +66,8 @@ The pasted image opens as a **temporary file** (PNG, keeping any transparency). 
 | **Slideshow** | same as F5 |
 | **Set as default image viewer...** | opens *Settings → Default apps → CorbolImg* |
 | **Lingua / Language** | automatic (Windows language), Italian, English or another included language |
+| **Welcome tour...** | the first-start tour: viewer, converter, the *Blade Runner*-style AI grid, Create and Edit with AI |
+| **Guide (wiki)** | opens this wiki, in the app language |
 | **Check for updates** | looks for a new version on GitHub; see [[Installation]] |
 | **Check automatically (once a day)** | off by default |
 | **Project page (GitHub)** | opens the project site |
