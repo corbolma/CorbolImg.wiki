@@ -45,8 +45,14 @@ Open and close it with **I** or the ⓘ button. It shows:
 | F5 | slideshow | Ctrl+W | close |
 | G | [[AI grid|AI-grid]] | Ctrl+V | paste |
 | Ctrl+N | [[Create with AI|Create-with-AI]] | Ctrl+M | [[edit with AI|Create-with-AI#editing-a-photo]] |
+| Ctrl+P | print | | |
 
 **Ctrl+C** copies the image to the clipboard: you can paste it into another program or, as a file, into File Explorer. **Del** moves the file to the **Recycle Bin**, where it can be restored.
+
+## Printing
+The **printer** button in the top bar, **Ctrl+P**, **⋯ → Print...** or right click → *Print...* print the image shown, including unsaved rotations. First you choose the printer in the Windows dialog (also *Microsoft Print to PDF* to make a PDF).
+- The page is **landscape or portrait like the image**, with a half-inch margin, and the image is **centered**.
+- It prints at the **actual size** given by the file (its DPI) if it fits; if it is larger it is **shrunk to fill the page**. Small images are not enlarged, so they don't get blurry.
 
 ## Pasting from the clipboard
 **Ctrl+V** (or **Paste** in the ⋯ menu and the right-click menu) opens what you copied:
@@ -55,14 +61,17 @@ Open and close it with **I** or the ⓘ button. It shows:
 
 The pasted image opens as a **temporary file** (PNG, keeping any transparency). To keep it use **Save as** (Ctrl+S), which suggests the *Pictures* folder; you can also convert it or open it in the [[AI grid|AI-grid]]. Pasted images you don't save are **deleted after 7 days**. If you paste more than one, ← → moves between them.
 
-**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Edit with AI, Create an image with AI, Copy, Paste, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
+**Right-clicking** the image opens a menu with Save as, Convert, AI grid, Edit with AI, Create an image with AI, Copy, Paste, Print, Show in File Explorer, Rotate, Move to Recycle Bin, Information and Full screen.
 
 ## ⋯ menu
+The menu stays open while you move the mouse: it closes when you choose an item, click **⋯** again or elsewhere, press **Esc** or switch to another application. The same goes for the **Convert** and **Create** menus.
+
 | Item | What it does |
 |---|---|
 | **Show in File Explorer** | opens the folder with the file selected |
 | **Copy** | same as Ctrl+C |
 | **Paste** | same as Ctrl+V |
+| **Print...** | same as Ctrl+P; see [Printing](#printing) |
 | **Slideshow** | same as F5 |
 | **Set as default image viewer...** | opens *Settings → Default apps → CorbolImg* |
 | **Lingua / Language** | automatic (Windows language), Italian, English or another included language |

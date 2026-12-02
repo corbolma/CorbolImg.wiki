@@ -45,8 +45,14 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 | F5 | presentazione | Ctrl+W | chiudi |
 | G | [[Griglia IA|Griglia-IA]] | Ctrl+V | incolla |
 | Ctrl+N | [[Crea con l'IA|Crea-con-IA]] | Ctrl+M | [[modifica con l'IA|Crea-con-IA#modificare-una-foto]] |
+| Ctrl+P | stampa | | |
 
 **Ctrl+C** copia l'immagine negli appunti: puoi incollarla in un altro programma oppure, come file, in Esplora file. **Canc** sposta il file nel **Cestino**, da dove si può recuperare.
+
+## Stampare
+Il pulsante con la **stampante** nella barra in alto, **Ctrl+P**, **⋯ → Stampa...** o il tasto destro → *Stampa...* stampano l'immagine mostrata, comprese le rotazioni non ancora salvate. Prima si sceglie la stampante nella finestra di Windows (anche *Microsoft Print to PDF* per farne un PDF).
+- La pagina è **orizzontale o verticale come l'immagine**, con mezzo pollice di margine, e l'immagine è **centrata**.
+- Esce alle **dimensioni reali** indicate dal file (i suoi DPI) se ci sta; se è più grande viene **ridotta fino a riempire la pagina**. Le immagini piccole non vengono ingrandite, così non si sgranano.
 
 ## Incollare dagli appunti
 **Ctrl+V** (o **Incolla** nel menu ⋯ e nel menu del tasto destro) apre quello che hai copiato:
@@ -55,14 +61,17 @@ Si apre e si chiude con **I** o con il pulsante ⓘ. Mostra:
 
 L'immagine incollata si apre come **file temporaneo** (PNG, con l'eventuale trasparenza). Per tenerla usa **Salva come** (Ctrl+S), che propone la cartella *Immagini*; da lì puoi anche convertirla o aprirla nella [[Griglia IA|Griglia-IA]]. Le immagini incollate e non salvate vengono **cancellate dopo 7 giorni**. Se ne incolli più di una, con ← → passi dall'una all'altra.
 
-Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Modifica con l'IA, Crea un'immagine con l'IA, Copia, Incolla, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
+Il **tasto destro** sull'immagine apre un menu con Salva come, Converti, Griglia IA, Modifica con l'IA, Crea un'immagine con l'IA, Copia, Incolla, Stampa, Mostra in Esplora file, Ruota, Sposta nel Cestino, Informazioni e Schermo intero.
 
 ## Menu ⋯
+Il menu resta aperto mentre sposti il mouse: si chiude scegliendo una voce, cliccando di nuovo **⋯** o altrove, con **Esc** o passando a un'altra applicazione. Lo stesso vale per i menu di **Converti** e **Crea**.
+
 | Voce | Cosa fa |
 |---|---|
 | **Mostra in Esplora file** | apre la cartella con il file selezionato |
 | **Copia** | come Ctrl+C |
 | **Incolla** | come Ctrl+V |
+| **Stampa...** | come Ctrl+P; vedi [Stampare](#stampare) |
 | **Presentazione** | come F5 |
 | **Imposta come visualizzatore predefinito...** | apre *Impostazioni → App predefinite → CorbolImg* |
 | **Lingua / Language** | automatica (lingua di Windows), italiano, inglese o un'altra lingua inclusa |
