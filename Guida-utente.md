@@ -84,3 +84,8 @@ Il menu resta aperto mentre sposti il mouse: si chiude scegliendo una voce, clic
 
 ## Impostazioni
 CorbolImg ricorda la dimensione delle finestre, il pannello informazioni aperto o chiuso, la lingua e le ultime scelte del convertitore. Sono salvate in `%APPDATA%\CorbolImg\settings.txt`.
+
+## Memoria (tutte le app Corbol)
+*Dalla 1.15.1.* Nelle impostazioni dell'assistente la casella **Ricorda le risposte e riusale senza richiederle all'IA** accende o spegne la memoria. È una sola per tutte le app e tutti i servizi, ed è accesa all'inizio.
+
+Per ora la usa soltanto la scheda Lisp di **CorbolPrompt**, con `(know "domanda")`: CorbolImg non salva e non riusa risposte. Le risposte restano su questo PC, in file leggibili (`%LOCALAPPDATA%\Corbol\brain`); password e chiavi riconosciute non si salvano. Spegnerla non cancella niente. Vedi [la memoria](https://github.com/corbolma/CorbolPrompt/wiki/Lisp#la-memoria) nella wiki di CorbolPrompt.

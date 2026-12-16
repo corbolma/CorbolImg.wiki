@@ -84,3 +84,8 @@ The menu stays open while you move the mouse: it closes when you choose an item,
 
 ## Settings
 CorbolImg remembers window sizes, whether the information panel is open, the language and your last converter choices. They are saved in `%APPDATA%\CorbolImg\settings.txt`.
+
+## Memory (all Corbol apps)
+*Since 1.15.1.* In the assistant settings the box **Remember the answers and reuse them without asking the AI again** turns the memory on or off. There is one switch for all the apps and services, and it is on at first.
+
+For now only **CorbolPrompt**'s Lisp tab uses it, with `(know "question")`: CorbolImg neither saves nor reuses answers. The answers stay on this PC, in readable files (`%LOCALAPPDATA%\Corbol\brain`); recognized passwords and keys are not saved. Turning it off deletes nothing. See [the memory](https://github.com/corbolma/CorbolPrompt/wiki/Lisp-guide#the-memory) in CorbolPrompt's wiki.
